@@ -17,7 +17,7 @@ Technical writer and editor who brings nearly eight years of hands-on enterprise
 
 ## Projects and Contributions
 
-* **Getting Started with Your Managed Mac:** end-user quick-start guide for non-technical employees. Includes setup and troubleshooting flowcharts (Mermaid). [View the project](https://mackmike.github.io/technical-writing-portfolio-site/projects/managed-mac-onboarding-guide/)
+* **Getting Started with Your Managed Mac:** end-user quick-start guide for non-technical employees. Includes setup and troubleshooting flowcharts (Mermaid). [View the project](https://mackmike.github.io/technical-writing-portfolio-site/projects/managed-mac-onboarding/)
 * **Troubleshooting Compliance Failures on Jamf-Managed Macs:** knowledge base article for IT support and engineering teams, organized by symptom with a decision-flow diagram. [View the project](https://mackmike.github.io/technical-writing-portfolio-site/projects/jamf-managed-mac-compliance-troubleshooting/)
 * **Troubleshooting VPN Certificate Issues on Managed macOS Devices:** knowledge base article for support teams with step-by-step remediation and escalation criteria. [View the project](https://mackmike.github.io/technical-writing-portfolio-site/projects/vpn-certificate-troubleshooting-project/)
 * **Migrate User Administrative Tool:** administrator guide, plus edited prompts, warnings, comments, and error handling for an AppleScript tool. [View the project](https://mackmike.github.io/technical-writing-portfolio-site/projects/migration-tool-project/)
