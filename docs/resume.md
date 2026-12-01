@@ -1,5 +1,5 @@
 ## Professional Summary
-Technical writer and editor who brings nearly eight years of hands-on enterprise macOS engineering to user and administrator documentation. Documented that engineering work throughout, then spent more than two years building a dedicated writing practice: Apache OpenOffice technical editing, CIS macOS Benchmark contributions, and a public portfolio built with Markdown, Git, GitHub, MkDocs, and DITA. WWrites task-based user guides, administrator documentation, knowledge base articles, and troubleshooting content for end users and IT teams, using a docs-as-code workflow and working within Agile engineering teams.
+Technical writer and editor who brings nearly eight years of hands-on enterprise macOS engineering to user and administrator documentation. Documented that engineering work throughout, then spent more than two years building a dedicated writing practice: Apache OpenOffice technical editing, CIS macOS Benchmark contributions, and a public portfolio built with Markdown, Git, GitHub, MkDocs, and DITA. Writes task-based user guides, administrator documentation, knowledge base articles, and troubleshooting content for end users and IT teams, using a docs-as-code workflow and working within Agile engineering teams.
 
 [Download PDF Resume](../assets/pdfs/scarborough-resume.pdf)
 
