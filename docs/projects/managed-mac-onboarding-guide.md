@@ -45,7 +45,8 @@ Before starting setup, make sure you have:
 
 * Your company email address
 
-	* Example: `jbob@mycompany.com`
+	Example: `jbob@mycompany.com`
+	
 * Your company password
 * Your approved MFA method on your iPhone or other iOS device
 * Access to a Wi-Fi network (home or public is OK for initial setup)
