@@ -55,4 +55,4 @@ This sample demonstrates the value of technical editing as a core documentation 
 - **View repository:**  [GitHub Repository](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio)
 
 ## Related Skills
-Technical editing, copyediting, content editing, structural editing, end-user documentation/Users/macmike/Desktop/Cleanup By Project/OpenOffice/Links/Project Link/Apache OpenOffice Technical Editing - Michael Scarborough Technical Writing Portfolio.webloc
+Technical editing, copyediting, content editing, structural editing, end-user documentation
