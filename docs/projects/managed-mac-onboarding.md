@@ -4,7 +4,7 @@
 
 **Origin:** A simplified version of the onboarding guide I wrote as a macOS engineer at BlackRock. Company-specific details are replaced with generic ones.
 
-[Read the guide](managed-mac-onboarding-guide.md){ .md-button .md-button--primary } [View the Markdown source](https://github.com/MackMike/technical-writing-portfolio-site/blob/main/docs/projects/managed-mac-onboarding-guide.md){ .md-button }
+[Read the guide](managed-mac-onboarding-guide.md){ .md-button .md-button--primary } [View the Markdown source](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio/blob/main/docs/projects/managed-mac-onboarding-guide.md){ .md-button }
 
 ## Context
 
