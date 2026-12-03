@@ -1,5 +1,8 @@
 site_name: Michael Scarborough | Technical Writing Portfolio
 site_url: https://portfolio.macmike.net/
+repo_url: https://github.com/MackMike/technical-writing-portfolio-site
+repo_name: View source on GitHub
+edit_uri: blob/main/docs/
 
 theme:
   name: material
@@ -7,6 +10,7 @@ theme:
   favicon: images/favicon.png
   features:
     - content.code.copy
+    - content.action.view
 
 extra:
   analytics:
@@ -18,15 +22,26 @@ nav:
   - About: about.md
   - Resume: resume.md
   - Projects:
-      - Managed macOS Onboarding Guide: projects/managed-mac-onboarding.md
-      - "KB Article: Troubleshooting Compliance Failures on Jamf-Managed Macs": projects/jamf-managed-mac-compliance-troubleshooting.md
-      - "KB Article: Troubleshooting VPN Certificate Issues on Managed macOS Devices": projects/vpn-certificate-troubleshooting-project.md
-      - Migrate User Administrative Tool Documentation: projects/migration-tool-project.md
-      - "DITA Sample: Managed macOS Onboarding Guide": projects/dita-managed-mac-onboarding.md
-      - Apache OpenOffice Technical Editing: projects/openoffice-technical-editing-project.md
-      - Atari Computer User Guide: projects/atari-user-guide-project.md
+      - Jamf Compliance Troubleshooting (KB):
+          - About this sample: projects/jamf-managed-mac-compliance-troubleshooting.md
+          - The article: projects/jamf-managed-mac-compliance-troubleshooting-article.md
+      - Apache OpenOffice Editing:
+          - About this sample: projects/openoffice-technical-editing-project.md
+          - Editing examples: projects/openoffice-technical-editing.md
+      - Managed Mac Onboarding Guide:
+          - About this sample: projects/managed-mac-onboarding.md
+          - The guide: projects/managed-mac-onboarding-guide.md
+      - DITA Onboarding Guide:
+          - About this sample: projects/dita-managed-mac-onboarding.md
+          - The DITA set: projects/dita-managed-mac-onboarding-guide.md
+      - Migrate User Tool:
+          - About this sample: projects/migration-tool-project.md
+          - Documentation and script: projects/migrate-user-administrative-tool.md
+      - VPN Certificate Troubleshooting (KB):
+          - About this sample: projects/vpn-certificate-troubleshooting-project.md
+          - The article: projects/vpn-certificate-troubleshooting-managed-macos.md
       - Reading List API:
-          - Project Overview: projects/reading-list-api-project.md
+          - About this sample: projects/reading-list-api-project.md
           - API Documentation: projects/reading-list-api/index.md
           - Quickstart: projects/reading-list-api/quickstart.md
           - Authentication: projects/reading-list-api/authentication.md
@@ -34,6 +49,9 @@ nav:
           - API reference: projects/reading-list-api/reference.md
           - Process and tooling: projects/reading-list-api/process.md
           - Changelog: projects/reading-list-api/changelog.md
+      - Atari User Guide:
+          - About this sample: projects/atari-user-guide-project.md
+          - The guide: projects/atari-user-guide.md
 
 plugins:
   - search
