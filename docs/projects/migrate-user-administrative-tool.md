@@ -1,4 +1,6 @@
-# Migrate User Administrative Tool Project Page
+# Migrate User Administrative Tool: Revised Documentation and Script
+
+> 📁 **Portfolio sample.** [About this sample](migration-tool-project.md): where it came from and the decisions behind it.
 
 ## Project Background
 
@@ -38,8 +40,7 @@ Administrator-facing instructions covering the tool’s purpose, prerequisites, 
 ### Revised AppleScript
 Portfolio edition of the script with improved comments, prompts, warnings, and readability refinements.
 
-```
-applescript
+```applescript
 
 -- Migrate User Application
 -- Portfolio edition
@@ -127,13 +128,12 @@ Error details:
 	end try
 end tell
 ```
-- [Download Revised AppleScript](https://mackmike.github.io/technical-writing-portfolio-site/assets/pdfs/code/migrate-user-tool.applescript)
+- [Download Revised AppleScript](../assets/pdfs/code/migrate-user-tool.applescript)
 
 ### Original AppleScript
 Original version of the script included to show the basis for revision and improvement.
 
-```
-applescript
+```applescript
 
 -- First, we need to get the old home folder name
 -- Then we need to get the new home folder name
@@ -179,7 +179,7 @@ tell application "Finder"
 end tell
 ```
 
-- [Download Original AppleScript](https://mackmike.github.io/technical-writing-portfolio-site/assets/pdfs/code/migrate-user-tool-original.applescript)
+- [Download Original AppleScript](../assets/pdfs/code/migrate-user-tool-original.applescript)
 
 ## Comparison Value
 
