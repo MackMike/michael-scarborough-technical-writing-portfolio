@@ -1,5 +1,7 @@
 # Troubleshooting Compliance Failures on Jamf-Managed Macs
 
+> 📁 **Portfolio sample.** [About this sample](jamf-managed-mac-compliance-troubleshooting.md): where it came from and the decisions behind it.
+
 This article describes how to diagnose and remediate a Jamf-managed Mac that appears noncompliant in Jamf Pro or in a downstream compliance workflow. Use it to determine whether the issue is caused by stale inventory, broken MDM enrollment, failed policy execution, missing configuration, or an actual device-state problem.
 
 > ℹ️ **Scope:** This article is written for a classic Jamf Pro workflow built on MDM commands, configuration profiles, policies, and inventory. If your environment also uses Blueprints (declarative device management) or Jamf Compliance Benchmarks, device state may be reported differently. Adapt the checks to match how your environment reports compliance.
