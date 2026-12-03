@@ -1,52 +1,23 @@
-# KB Article: Troubleshooting Compliance Failures on Jamf-Managed Macs
+# Troubleshooting Compliance Failures on Jamf-Managed Macs
 
-**One-sentence summary:**  
-Internal knowledge base article that helps IT support teams diagnose and remediate compliance failures on Jamf-managed macOS devices.
+**Type:** Internal KB article · **Audience:** Help Desk, desktop support, and Mac engineers · **Tools:** Markdown, MkDocs, Mermaid
 
-## Overview
-This project is an internal IT knowledge base article for troubleshooting compliance failures on company-managed Macs enrolled in Jamf Pro. The article guides support teams through practical validation and remediation steps, including checking inventory freshness, reviewing MDM command behavior, validating configuration profiles, confirming FileVault and escrow status, reviewing policy execution, and determining when reenrollment is appropriate. It was written to support consistent triage and faster issue resolution in enterprise macOS environments.
+**Origin:** Based on a common problem I supported as a macOS engineer at BlackRock: Macs that stopped reporting to Jamf Pro.
 
-## Audience
-- macOS device management engineers
-- Desktop support technicians
-- Help Desk teams
+[Read the article](jamf-managed-mac-compliance-troubleshooting-article.md){ .md-button .md-button--primary } [View the Markdown source](https://github.com/MackMike/technical-writing-portfolio-site/blob/main/docs/projects/jamf-managed-mac-compliance-troubleshooting-article.md){ .md-button }
 
-## Documentation Goal
-The goal of this documentation is to help internal support teams diagnose compliance issues efficiently and follow clear remediation steps. It is intended to improve troubleshooting consistency, reduce unnecessary escalations, and shorten time to resolution.
+## Context
 
-## What This Sample Demonstrates
-- Internal knowledge base writing
-- Technical troubleshooting documentation
-- Remediation-focused procedural writing
-- Writing for enterprise IT support audiences
-- Clear organization of complex support workflows
+When a Mac stops reporting to Jamf Pro, the problem shows up in different places. Users open tickets because Self Service stops working or a certificate request fails. Engineers notice a Mac that hasn't checked in for weeks and is missing updates. Each symptom can have a different cause: stale inventory, a broken MDM channel, a failed policy, or a control that really is missing. Without a shared process, technicians often jump straight to re-enrollment, the slowest and most disruptive fix.
 
-## Tools / Methods
-- Markdown
-- MkDocs
-- Mermaid
-- GitHub
-- Version-controlled documentation workflow
-- Internal knowledge base documentation practices
+## Constraints
 
-## Challenges / Writing Considerations
-* This article was written for a technical internal audience, so it needed to be concise, efficient, and immediately useful during support work. 
-* A key writing challenge was balancing diagnosis with remediation by providing not only validation steps but also actionable next steps such as profile redeployment, policy reruns, inventory updates, and reenrollment decision points. 
-* The content also needed to reflect realistic Jamf Pro workflows and terminology without becoming overly dependent on a single organization’s environment or security configuration. 
-* The workflow was reorganized into three phases with a decision-flow diagram so readers can start at the check that matches their symptom instead of reading every step in order. The article is scoped to a classic profile-and-policy Jamf Pro workflow and notes where newer features may change how device state is reported.
+Readers are in the middle of a ticket, with a user waiting. Their skills range from Help Desk staff who know the Jamf Pro console to engineers who use the `jamf` binary. The article also had to work across Jamf environments, where some settings live in different places on different macOS versions.
 
-## Deliverables
-- Internal knowledge base article
-- Structured troubleshooting workflow
-- Practical remediation guidance
+## Decisions
 
-## Outcome / Why It Matters
-This sample demonstrates the ability to create effective internal support documentation for enterprise macOS environments. It shows how technical writing can improve troubleshooting consistency, support faster remediation, and present complex Jamf-based workflows in a clear, usable format for IT teams.
+I organized the article by symptom instead of by procedure. A table at the top sends readers straight to the check that matches what they see, and a decision-flow diagram answers the first question: is the Mac talking to Jamf at all? Fixes run from least to most disruptive, and re-enrollment has its own section with clear criteria for when to use it. A scope note says up front that Blueprints and Compliance Benchmarks report device state differently.
 
-## View the Project
-- **View final sample:** [Troubleshooting Compliance Failures on Jamf-Managed Macs](https://mackmike.github.io/technical-writing-portfolio-site/projects/jamf-managed-mac-compliance-troubleshooting-article/)
-- **View Markdown/source:** [`jamf-managed-mac-compliance-troubleshooting-article.md`](https://github.com/MackMike/technical-writing-portfolio-site/blob/main/docs/projects/jamf-managed-mac-compliance-troubleshooting-article.md)
-- **View repository:** [GitHub Repository](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio)
+## Result
 
-## Related Skills
-Technical writing, knowledge base writing, troubleshooting documentation, internal IT documentation, enterprise macOS documentation
+A technician can start from their symptom instead of step 1, rule out the common causes with four commands, and escalate with a checklist that answers the engineer's first questions in advance.
