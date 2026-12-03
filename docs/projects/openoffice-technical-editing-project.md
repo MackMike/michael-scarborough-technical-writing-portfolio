@@ -1,58 +1,23 @@
 # Apache OpenOffice Technical Editing
 
-**One-sentence summary:**  
-Technical editing portfolio sample demonstrating revisions to Apache OpenOffice user documentation to improve clarity, consistency, usability, and technical accuracy.
+**Type:** Technical editing of published user guides · **Audience:** Apache OpenOffice users · **Tools:** OpenDocument (.odt), Apache OpenOffice, Microsoft Word
 
-## Overview
-This project showcases technical editing work completed on Apache OpenOffice user guides. Rather than authoring documentation from scratch, this sample focuses on improving existing end-user content through revision, organization, and editorial refinement. The work includes edits to major user guides for Calc 4.1, Draw 4.1, Impress 4.1, and Math 4.1, with attention to readability, consistency, structure, and published documentation quality.
+**Origin:** Volunteer technical editing for the Apache OpenOffice project. The guides are published, and I'm credited by name in their acknowledgments.
 
-## Audience
-- Hiring managers reviewing technical writing and editing portfolios
-- Documentation teams
-- Technical communication professionals
+[See the editing examples](openoffice-technical-editing.md){ .md-button .md-button--primary } [View the published guides](https://wiki.openoffice.org/wiki/Documentation/AOO4_User_Guides/AOO4.1_User_Guide_Chapters){ .md-button }
 
-## Documentation Goal
-The goal of this project is to demonstrate technical editing skills in a real documentation environment. It shows how editorial work can improve the quality, usability, and consistency of published end-user documentation while preserving the original technical meaning.
+## Context
 
-## What This Sample Demonstrates
-- Technical editing for end-user documentation
-- Consistent editing across large documentation sets
-- Copyediting and style correction
-- Structural and content editing
-- Usability-focused documentation revision
+The Apache OpenOffice 4.1 user guides cover Calc, Math, Draw, and Impress. They're long, they're written by volunteers, and they're published on the project wiki and as downloadable guides that users rely on to learn the software. I edited chapters across all four.
 
-## Editing Focus
-- Clarity
-- Consistency
-- Structure
-- Grammar and style corrections
-- Terminology improvements
-- Usability improvements
+## Constraints
 
-## Tools / Methods
-- OpenDocument Text (.odt) files
-- Apache OpenOffice documentation
-- Microsoft Word
-- GitHub
-- Copyediting
-- Structural editing
+I wasn't the author, so every edit had to improve the text without changing what it said about the software. The guides already had established structure, terminology, and formatting, and my changes had to fit those conventions. With many contributors, the same kinds of problems came up again and again in different forms.
 
-## Challenges / Writing Considerations
-A key challenge in this project was editing large documentation sets while maintaining consistency across substantial user guides with established structure, terminology, and formatting patterns. The work also required balancing technical accuracy with readability so that edits improved flow and usability without changing intended meaning. Because this is an editing sample rather than an original writing sample, another consideration was how to present editorial contributions clearly through representative edits, source files, final documents, and published content.
+## Decisions
 
-## Deliverables
-- Edited user guide samples
-- Representative before-and-after edits
-- Source and final documentation files
-- Links to published Apache OpenOffice Wiki content
+Clarity was the most frequent problem, so I treated it as the main job: rewriting sentences so readers could find the instruction without rereading. Along the way, I fixed grammar, spelling, sentence structure, and word choice, and I standardized terminology so the same feature had the same name everywhere. I caught the majority of those errors in the guides I worked on. For this portfolio, I chose representative edits in four categories (consistency, copyediting, content, and structure) and kept the unedited chapters so readers can compare them.
 
-## Outcome / Why It Matters
-This sample demonstrates the value of technical editing as a core documentation skill. It demonstrates my ability to strengthen existing documentation through revisions, consistency, and usability improvements, and highlights the editorial judgment required to enhance published content without altering its technical intent. For hiring managers and documentation teams, this project provides evidence of practical editing skills applied in a real-world documentation environment.
+## Result
 
-## View the Project
-- **View final sample:** [Apache OpenOffice Technical Editing](https://mackmike.github.io/technical-writing-portfolio-site/projects/openoffice-technical-editing/)
-- **View Markdown/source:** [Apache OpenOffice Technical Editing Source](https://github.com/MackMike/technical-writing-portfolio-site/blob/main/docs/projects/openoffice-technical-editing.md)
-- **View repository:**  [GitHub Repository](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio)
-
-## Related Skills
-Technical editing, copyediting, content editing, structural editing, end-user documentation
+The edited guides are published, and I'm named in their acknowledgments. The before-and-after examples show the kind of changes I make and why.
