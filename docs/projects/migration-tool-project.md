@@ -1,70 +1,23 @@
 # Migrate User Administrative Tool Documentation
 
-**One-sentence summary:**  
-Technical writing and editing sample for an AppleScript-based macOS administrative tool used to restore ownership and group permissions on migrated user home folders after reimaging.
+**Type:** Administrator guide, interface text, and code comments · **Audience:** Desktop support technicians and macOS administrators · **Tools:** AppleScript, Markdown
 
-## Overview
+**Origin:** My own AppleScript tool, used by the Desktop team at BlackRock. This sample is my edit of my own earlier work, with the original included for comparison.
 
-This sample highlights my technical writing and editing work on documentation for an internal AppleScript-based macOS administrative tool. The original utility supported an enterprise migration workflow after a Mac had been reimaged and a user’s home folder restored. Its purpose was to update ownership and group permissions so the user could log in and access their files.
+[See the revised documentation and script](migrate-user-administrative-tool.md){ .md-button .md-button--primary } [View the original script](https://github.com/MackMike/technical-writing-portfolio-site/blob/main/docs/assets/pdfs/code/migrate-user-tool-original.applescript){ .md-button }
 
-For this portfolio version, I revised the administrator documentation, prompts, warnings, and code comments to improve clarity, usability, maintainability, and audience appropriateness while preserving the original workflow and administrative intent.
+## Context
 
-## Audience
+One of the fastest ways to move someone to a new Mac was to copy their entire home folder onto a freshly imaged machine. When a technician then created a user with the same name in System Settings, macOS detected the folder and offered to assign it to that user. The copied files could still carry the wrong ownership and permissions, though. This tool fixed those permissions.
 
-- Platform administrators
-- Desktop support technicians
-- macOS administrators
+## Constraints
 
-## Documentation Goal
+The tool runs a recursive ownership change, with administrator privileges, on an entire home folder. A wrong name or a folder in the wrong place affects the wrong files. Technicians ran it in the middle of a migration, often with the user waiting, and for most of them the dialog boxes were the only documentation they ever saw.
 
-The goal of this documentation is to help administrators complete a post-imaging migration task accurately and safely. It explains the tool’s purpose, prerequisites, limitations, and expected outcomes in a clear, task-focused format.
+## Decisions
 
-## What This Sample Demonstrates
+I rewrote every prompt to say exactly what to enter and where to find it ("Enter the name exactly as it appears in /Users"). I replaced "LAST CHANCE! Bad things may happen…" with a confirmation that lists the three conditions to check, and "Something went wrong. Sorry." with a list of likely causes. While editing, I found and fixed two bugs: the group change ran only if the ownership change failed, and the success message appeared even after an error. I also added an administrator README covering prerequisites and limitations.
 
-- Writing for a technical administrator audience
-- Procedural and task-based documentation
-- Revision of existing technical documentation
-- Clear prerequisite, limitation, and warning content
-- Usability-focused editing of prompts and interface text
-- Improved code comments for maintainability
-- Troubleshooting support for operational tasks
+## Result
 
-## Tools / Methods
-
-- AppleScript
-- Markdown
-- GitHub
-- Technical editing
-- Documentation revision
-
-## Challenges / Writing Considerations
-
-A key challenge was adapting an internal administrative tool for a public portfolio while preserving its technical context. The documentation needed to stay concise, accurate, and professionally structured for an experienced administrator audience.
-
-It also needed to clearly communicate critical prerequisites:
-
-- the migrated home folder must already exist in `/Users`
-- the entered account name must exactly match the home folder name
-- administrator credentials must be available
-- the Mac must be bound to Active Directory before the tool is run
-
-## Deliverables
-
-- Administrator guide documenting purpose, prerequisites, limitations, steps, and expected results
-- Revised AppleScript with improved comments, prompts, warnings, and readability refinements
-- Original AppleScript included for comparison
-- Project page describing the documentation and editing approach
-
-## Outcome / Why It Matters
-
-This sample demonstrates my ability to turn an internal administrative workflow into clear, maintainable, audience-focused documentation. It reflects strong audience awareness, procedural clarity, usability-focused revision, and careful handling of technical prerequisites and warnings.
-
-## View the Project
-
-- **View project page:** [Migrate User Administrative Tool Project](https://mackmike.github.io/technical-writing-portfolio-site/projects/migrate-user-administrative-tool/)
-- **View Markdown/source:** [Migrate User Administrative Tool Project Source](https://github.com/MackMike/technical-writing-portfolio-site/blob/main/docs/projects/migrate-user-administrative-tool.md)
-- **View repository:** [GitHub Repository](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio)
-
-## Related Skills
-
-Technical writing, technical editing, procedural documentation, administrator documentation, usability editing, troubleshooting documentation, and documentation revision
+The sample shows editing at three levels for the same tool: the interface text, the code comments, and the administrator documentation, with the original and revised scripts side by side.
