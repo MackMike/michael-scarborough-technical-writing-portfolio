@@ -28,9 +28,18 @@ I am most interested in user-focused documentation roles, especially those invol
 
 My deepest subject matter experience is in macOS and enterprise IT, but I enjoy learning new products and writing for different audiences.
 
+## Writing About Documentation
+
+A few of my LinkedIn posts on how I think about technical writing:
+
+- [Audience Awareness — and Why It Matters](https://tinyurl.com/4x3vuh3j): designing documentation for readers with different levels of experience, context, and confidence.
+- [Documentation as User Support — and Why It Matters](https://tinyurl.com/4xrru9pv): how good documentation anticipates questions and reduces support tickets.
+- [Administrator Content — and Why It Matters](https://tinyurl.com/2rx58ahp): writing admin documentation that supports higher-impact decisions with clear scope, warnings, and outcomes.
+- [Confirmation Before Detail — and Why It Matters](https://tinyurl.com/4rw65rs2): structuring troubleshooting content so readers can quickly tell whether a procedure matches their issue.
+
 ## Links
 
 - [Resume](resume.md)
 - [LinkedIn](https://www.linkedin.com/in/miscarborough/)
 - [GitHub](https://github.com/MackMike)
-- [Portfolio source repository](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio)
+- [Portfolio source on GitHub](https://github.com/MackMike/technical-writing-portfolio-site)
