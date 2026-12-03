@@ -21,7 +21,7 @@
     
     
       
-        <title>Migrate User Administrative Tool Project Page - Michael Scarborough | Technical Writing Portfolio</title>
+        <title>Migrate User Administrative Tool: Revised Documentation and Script - Michael Scarborough | Technical Writing Portfolio</title>
       
     
     
@@ -72,7 +72,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#migrate-user-administrative-tool-project-page" class="md-skip">
+        <a href="#migrate-user-administrative-tool-revised-documentation-and-script" class="md-skip">
           Skip to content
         </a>
       
@@ -107,7 +107,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Migrate User Administrative Tool Project Page
+              Migrate User Administrative Tool: Revised Documentation and Script
             
           </span>
         </div>
@@ -953,7 +953,10 @@
 
 
 
-<h1 id="migrate-user-administrative-tool-project-page">Migrate User Administrative Tool Project Page</h1>
+<h1 id="migrate-user-administrative-tool-revised-documentation-and-script">Migrate User Administrative Tool: Revised Documentation and Script</h1>
+<blockquote>
+<p>📁 <strong>Portfolio sample.</strong> <a href="../migration-tool-project/">About this sample</a>: where it came from and the decisions behind it.</p>
+</blockquote>
 <h2 id="project-background">Project Background</h2>
 <p>This sample is based on an internal AppleScript-based macOS administrative tool originally used in an enterprise migration workflow. After a Mac was reimaged and a user’s home folder had already been restored to the target system, the tool was used to update ownership and group permissions so the user could successfully log in and access their files.</p>
 <p>The version included in this portfolio preserves the original workflow and administrative purpose while revising the surrounding documentation and script presentation to better reflect technical writing best practices.</p>
@@ -985,144 +988,140 @@
 </ul>
 <h3 id="revised-applescript">Revised AppleScript</h3>
 <p>Portfolio edition of the script with improved comments, prompts, warnings, and readability refinements.</p>
-<p><div class="highlight"><pre><span></span><code>applescript
+<p><div class="highlight"><pre><span></span><code><span class="c">-- Migrate User Application</span>
+<span class="c">-- Portfolio edition</span>
+<span class="c">--</span>
+<span class="c">-- Purpose:</span>
+<span class="c">-- Restore ownership and group permissions on a migrated user home folder</span>
+<span class="c">-- after a Mac has been reimaged.</span>
+<span class="c">--</span>
+<span class="c">-- Intended audience:</span>
+<span class="c">-- Platform administrators, desktop support technicians, and macOS administrators</span>
+<span class="c">--</span>
+<span class="c">-- Assumptions:</span>
+<span class="c">-- 1. The user&#39;s home folder has already been copied to /Users on the target Mac.</span>
+<span class="c">-- 2. The entered value matches the user&#39;s short name/home folder name exactly.</span>
+<span class="c">-- 3. The Mac is bound to Active Directory.</span>
+<span class="c">-- 4. The administrator running the script has valid admin credentials.</span>
+<span class="c">--</span>
+<span class="c">-- This script does not validate the entered account name against LDAP or Active Directory.</span>
 
--- Migrate User Application
--- Portfolio edition
---
--- Purpose:
--- Restore ownership and group permissions on a migrated user home folder
--- after a Mac has been reimaged.
---
--- Intended audience:
--- Platform administrators, desktop support technicians, and macOS administrators
---
--- Assumptions:
--- 1. The user&#39;s home folder has already been copied to /Users on the target Mac.
--- 2. The entered value matches the user&#39;s short name/home folder name exactly.
--- 3. The Mac is bound to Active Directory.
--- 4. The administrator running the script has valid admin credentials.
---
--- This script does not validate the entered account name against LDAP or Active Directory.
+<span class="k">tell</span> <span class="nb">application</span> <span class="s2">&quot;Finder&quot;</span>
+    <span class="k">set</span> <span class="nv">validAnswer</span> <span class="k">to</span> <span class="no">false</span>
 
-tell application &quot;Finder&quot;
-    set validAnswer to false
+    <span class="c">-- Prompt for the user&#39;s short name/home folder name and require confirmation.</span>
+    <span class="k">repeat</span> <span class="k">while</span> <span class="p">(</span><span class="nv">validAnswer</span> <span class="o">=</span> <span class="no">false</span><span class="p">)</span>
+        <span class="nb">display dialog</span> <span class="s2">&quot;Enter the Active Directory short name (home folder name) for the account being migrated.</span>
 
-    -- Prompt for the user&#39;s short name/home folder name and require confirmation.
-    repeat while (validAnswer = false)
-        display dialog &quot;Enter the Active Directory short name (home folder name) for the account being migrated.
+<span class="s2">Important:</span>
+<span class="s2">• Enter the name exactly as it appears in /Users</span>
+<span class="s2">• Do not enter the user&#39;s full name&quot;</span> <span class="nv">default</span> <span class="nv">answer</span> <span class="s2">&quot;&quot;</span> <span class="nb">buttons</span> <span class="p">{</span><span class="s2">&quot;Continue&quot;</span><span class="p">}</span> <span class="nv">default</span> <span class="nb">button</span> <span class="mi">1</span>
+        <span class="k">set</span> <span class="nv">ADUserName</span> <span class="k">to</span> <span class="na">text returned</span> <span class="k">of</span> <span class="no">result</span>
 
-Important:
-• Enter the name exactly as it appears in /Users
-• Do not enter the user&#39;s full name&quot; default answer &quot;&quot; buttons {&quot;Continue&quot;} default button 1
-        set ADUserName to text returned of result
+        <span class="nb">display dialog</span> <span class="s2">&quot;Confirm the account name:</span>
 
-        display dialog &quot;Confirm the account name:
+<span class="s2">&quot;</span> <span class="o">&amp;</span> <span class="nv">ADUserName</span> <span class="o">&amp;</span> <span class="s2">&quot;</span>
 
-&quot; &amp; ADUserName &amp; &quot;
+<span class="s2">This value must exactly match the user&#39;s home folder name in /Users.&quot;</span> <span class="nb">buttons</span> <span class="p">{</span><span class="s2">&quot;Re-enter&quot;</span><span class="p">,</span> <span class="s2">&quot;Quit&quot;</span><span class="p">,</span> <span class="s2">&quot;Confirm&quot;</span><span class="p">}</span> <span class="nv">default</span> <span class="nb">button</span> <span class="s2">&quot;Confirm&quot;</span>
 
-This value must exactly match the user&#39;s home folder name in /Users.&quot; buttons {&quot;Re-enter&quot;, &quot;Quit&quot;, &quot;Confirm&quot;} default button &quot;Confirm&quot;
+        <span class="k">if</span> <span class="na">button returned</span> <span class="k">of</span> <span class="no">result</span> <span class="ow">is</span> <span class="s2">&quot;Confirm&quot;</span> <span class="k">then</span>
+            <span class="k">set</span> <span class="nv">validAnswer</span> <span class="k">to</span> <span class="no">true</span>
+        <span class="k">else</span> <span class="k">if</span> <span class="na">button returned</span> <span class="k">of</span> <span class="no">result</span> <span class="ow">is</span> <span class="s2">&quot;Quit&quot;</span> <span class="k">then</span>
+            <span class="k">error</span> <span class="nv">number</span> <span class="o">-</span><span class="mi">128</span>
+        <span class="k">end</span> <span class="k">if</span>
+    <span class="k">end</span> <span class="k">repeat</span>
 
-        if button returned of result is &quot;Confirm&quot; then
-            set validAnswer to true
-        else if button returned of result is &quot;Quit&quot; then
-            error number -128
-        end if
-    end repeat
+    <span class="c">-- Confirm that the migrated home folder is already in the expected location.</span>
+    <span class="nb">display dialog</span> <span class="s2">&quot;Verify that the user&#39;s home folder has already been copied to the /Users directory on this Mac.</span>
 
-    -- Confirm that the migrated home folder is already in the expected location.
-    display dialog &quot;Verify that the user&#39;s home folder has already been copied to the /Users directory on this Mac.
+<span class="s2">Select OK only after this has been confirmed.&quot;</span> <span class="nb">buttons</span> <span class="p">{</span><span class="s2">&quot;OK&quot;</span><span class="p">,</span> <span class="s2">&quot;Cancel&quot;</span><span class="p">}</span> <span class="nv">default</span> <span class="nb">button</span> <span class="s2">&quot;OK&quot;</span>
+    <span class="k">if</span> <span class="na">button returned</span> <span class="k">of</span> <span class="no">result</span> <span class="ow">is</span> <span class="s2">&quot;Cancel&quot;</span> <span class="k">then</span> <span class="k">error</span> <span class="nv">number</span> <span class="o">-</span><span class="mi">128</span>
 
-Select OK only after this has been confirmed.&quot; buttons {&quot;OK&quot;, &quot;Cancel&quot;} default button &quot;OK&quot;
-    if button returned of result is &quot;Cancel&quot; then error number -128
+    <span class="c">-- Provide a final confirmation before permissions are updated.</span>
+    <span class="nb">display dialog</span> <span class="s2">&quot;Final confirmation:</span>
 
-    -- Provide a final confirmation before permissions are updated.
-    display dialog &quot;Final confirmation:
+<span class="s2">This tool will update ownership and group permissions for:</span>
+<span class="s2">/Users/&quot;</span> <span class="o">&amp;</span> <span class="nv">ADUserName</span> <span class="o">&amp;</span> <span class="s2">&quot;</span>
 
-This tool will update ownership and group permissions for:
-/Users/&quot; &amp; ADUserName &amp; &quot;
+<span class="s2">Proceed only if:</span>
+<span class="s2">• the account name is correct</span>
+<span class="s2">• the home folder is in the correct location</span>
+<span class="s2">• the Mac is bound to Active Directory&quot;</span> <span class="nb">buttons</span> <span class="p">{</span><span class="s2">&quot;Cancel&quot;</span><span class="p">,</span> <span class="s2">&quot;Proceed&quot;</span><span class="p">}</span> <span class="nv">default</span> <span class="nb">button</span> <span class="s2">&quot;Proceed&quot;</span>
+    <span class="k">if</span> <span class="na">button returned</span> <span class="k">of</span> <span class="no">result</span> <span class="ow">is</span> <span class="s2">&quot;Cancel&quot;</span> <span class="k">then</span> <span class="k">error</span> <span class="nv">number</span> <span class="o">-</span><span class="mi">128</span>
 
-Proceed only if:
-• the account name is correct
-• the home folder is in the correct location
-• the Mac is bound to Active Directory&quot; buttons {&quot;Cancel&quot;, &quot;Proceed&quot;} default button &quot;Proceed&quot;
-    if button returned of result is &quot;Cancel&quot; then error number -128
+    <span class="c">-- Apply ownership to the specified home folder.</span>
+    <span class="k">try</span>
+        <span class="nb">do shell script</span> <span class="s2">&quot;chown -R &quot;</span> <span class="o">&amp;</span> <span class="nb">quoted form</span> <span class="k">of</span> <span class="nv">ADUserName</span> <span class="o">&amp;</span> <span class="s2">&quot; /Users/&quot;</span> <span class="o">&amp;</span> <span class="nb">quoted form</span> <span class="k">of</span> <span class="nv">ADUserName</span> <span class="nv">with</span> <span class="nv">administrator</span> <span class="nv">privileges</span>
 
-    -- Apply ownership to the specified home folder.
-    try
-        do shell script &quot;chown -R &quot; &amp; quoted form of ADUserName &amp; &quot; /Users/&quot; &amp; quoted form of ADUserName with administrator privileges
+        <span class="c">-- Apply the staff group to the same home folder.</span>
+        <span class="nb">do shell script</span> <span class="s2">&quot;chgrp -R staff /Users/&quot;</span> <span class="o">&amp;</span> <span class="nb">quoted form</span> <span class="k">of</span> <span class="nv">ADUserName</span> <span class="nv">with</span> <span class="nv">administrator</span> <span class="nv">privileges</span>
 
-        -- Apply the staff group to the same home folder.
-        do shell script &quot;chgrp -R staff /Users/&quot; &amp; quoted form of ADUserName with administrator privileges
+        <span class="nb">display dialog</span> <span class="s2">&quot;Migration completed successfully for account:</span>
 
-        display dialog &quot;Migration completed successfully for account:
+<span class="s2">&quot;</span> <span class="o">&amp;</span> <span class="nv">ADUserName</span> <span class="nb">buttons</span> <span class="p">{</span><span class="s2">&quot;OK&quot;</span><span class="p">}</span> <span class="nv">default</span> <span class="nb">button</span> <span class="s2">&quot;OK&quot;</span>
 
-&quot; &amp; ADUserName buttons {&quot;OK&quot;} default button &quot;OK&quot;
+    <span class="nb">on</span> <span class="k">error</span> <span class="nv">errMsg</span> <span class="nv">number</span> <span class="nv">errNum</span>
+        <span class="nb">display dialog</span> <span class="s2">&quot;The migration could not be completed.</span>
 
-    on error errMsg number errNum
-        display dialog &quot;The migration could not be completed.
+<span class="s2">Check the following and try again:</span>
+<span class="s2">• The account name is correct</span>
+<span class="s2">• The home folder exists in /Users</span>
+<span class="s2">• The Mac is bound to Active Directory</span>
+<span class="s2">• Administrator credentials were entered successfully</span>
 
-Check the following and try again:
-• The account name is correct
-• The home folder exists in /Users
-• The Mac is bound to Active Directory
-• Administrator credentials were entered successfully
-
-Error details:
-&quot; &amp; errMsg buttons {&quot;OK&quot;} default button &quot;OK&quot;
-    end try
-end tell
+<span class="s2">Error details:</span>
+<span class="s2">&quot;</span> <span class="o">&amp;</span> <span class="nv">errMsg</span> <span class="nb">buttons</span> <span class="p">{</span><span class="s2">&quot;OK&quot;</span><span class="p">}</span> <span class="nv">default</span> <span class="nb">button</span> <span class="s2">&quot;OK&quot;</span>
+    <span class="k">end</span> <span class="k">try</span>
+<span class="k">end</span> <span class="k">tell</span>
 </code></pre></div>
-- <a href="https://mackmike.github.io/technical-writing-portfolio-site/assets/pdfs/code/migrate-user-tool.applescript">Download Revised AppleScript</a></p>
+- <a href="../../assets/pdfs/code/migrate-user-tool.applescript">Download Revised AppleScript</a></p>
 <h3 id="original-applescript">Original AppleScript</h3>
 <p>Original version of the script included to show the basis for revision and improvement.</p>
-<div class="highlight"><pre><span></span><code>applescript
+<div class="highlight"><pre><span></span><code><span class="c">-- First, we need to get the old home folder name</span>
+<span class="c">-- Then we need to get the new home folder name</span>
+<span class="c">-- We need to verify that the new user&#39;s home folder name is correctly entered</span>
+<span class="c">-- This asks for the user name, then confirms it&#39;s correct. It gives the option to quit at </span>
+<span class="c">-- this point. This script does not check LDAP to ensure the username is correct.</span>
 
--- First, we need to get the old home folder name
--- Then we need to get the new home folder name
--- We need to verify that the new user&#39;s home folder name is correctly entered
--- This asks for the user name, then confirms it&#39;s correct. It gives the option to quit at 
--- this point. This script does not check LDAP to ensure the username is correct.
+<span class="k">tell</span> <span class="nb">application</span> <span class="s2">&quot;Finder&quot;</span>
+    <span class="k">set</span> <span class="nv">validAnswer</span> <span class="k">to</span> <span class="no">false</span>
+    <span class="k">repeat</span> <span class="k">while</span> <span class="p">(</span><span class="nv">validAnswer</span> <span class="o">=</span> <span class="no">false</span><span class="p">)</span>
+        <span class="nb">display dialog</span> <span class="s2">&quot;Please give me the Active Directory user&#39;s home folder name for the account you&#39;re migrating.&quot;</span> <span class="nv">default</span> <span class="nv">answer</span> <span class="s2">&quot;&quot;</span>
+        <span class="k">set</span> <span class="nv">ADUserName</span> <span class="k">to</span> <span class="na">text returned</span> <span class="k">of</span> <span class="no">result</span>
+        <span class="nb">display dialog</span> <span class="s2">&quot;Is &quot;</span> <span class="o">&amp;</span> <span class="nv">ADUserName</span> <span class="o">&amp;</span> <span class="s2">&quot; the correct Active Directory user name?&quot;</span> <span class="nb">buttons</span> <span class="p">{</span><span class="s2">&quot;Yes&quot;</span><span class="p">,</span> <span class="s2">&quot;No&quot;</span><span class="p">,</span> <span class="s2">&quot;Quit&quot;</span><span class="p">}</span> <span class="nv">default</span> <span class="nb">button</span> <span class="mi">1</span>
+        <span class="k">if</span> <span class="no">result</span> <span class="o">=</span> <span class="p">{</span><span class="na">button returned</span><span class="p">:</span><span class="s2">&quot;Yes&quot;</span><span class="p">}</span> <span class="k">then</span>
+            <span class="k">set</span> <span class="nv">validAnswer</span> <span class="k">to</span> <span class="no">true</span>
+        <span class="k">else</span>
+            <span class="k">if</span> <span class="no">result</span> <span class="o">=</span> <span class="p">{</span><span class="na">button returned</span><span class="p">:</span><span class="s2">&quot;Quit&quot;</span><span class="p">}</span> <span class="k">then</span> <span class="k">error</span> <span class="nv">number</span> <span class="o">-</span><span class="mi">128</span>
+        <span class="k">end</span> <span class="k">if</span>
+    <span class="k">end</span> <span class="k">repeat</span>
 
-tell application &quot;Finder&quot;
-    set validAnswer to false
-    repeat while (validAnswer = false)
-        display dialog &quot;Please give me the Active Directory user&#39;s home folder name for the account you&#39;re migrating.&quot; default answer &quot;&quot;
-        set ADUserName to text returned of result
-        display dialog &quot;Is &quot; &amp; ADUserName &amp; &quot; the correct Active Directory user name?&quot; buttons {&quot;Yes&quot;, &quot;No&quot;, &quot;Quit&quot;} default button 1
-        if result = {button returned:&quot;Yes&quot;} then
-            set validAnswer to true
-        else
-            if result = {button returned:&quot;Quit&quot;} then error number -128
-        end if
-    end repeat
+    <span class="c">-- Now that we have the AD user name, we need to confirm it&#39;s in the right place</span>
 
-    -- Now that we have the AD user name, we need to confirm it&#39;s in the right place
+    <span class="nb">display dialog</span> <span class="s2">&quot;Make sure the user&#39;s home folder is now in the /Users directory. Click &#39;OK&#39; when that&#39;s done and not before&quot;</span> <span class="nv">default</span> <span class="nb">button</span> <span class="mi">1</span>
+    <span class="nb">display dialog</span> <span class="s2">&quot;LAST CHANCE! Bad things may happen if I don&#39;t have the correct name or the home folder isn&#39;t in the proper directory. Are you sure?&quot;</span> <span class="nb">buttons</span> <span class="p">{</span><span class="s2">&quot;No Way&quot;</span><span class="p">,</span> <span class="s2">&quot;Go For It&quot;</span><span class="p">}</span> <span class="nv">default</span> <span class="nb">button</span> <span class="mi">1</span>
 
-    display dialog &quot;Make sure the user&#39;s home folder is now in the /Users directory. Click &#39;OK&#39; when that&#39;s done and not before&quot; default button 1
-    display dialog &quot;LAST CHANCE! Bad things may happen if I don&#39;t have the correct name or the home folder isn&#39;t in the proper directory. Are you sure?&quot; buttons {&quot;No Way&quot;, &quot;Go For It&quot;} default button 1
+    <span class="c">-- Now we try to change the owner and group permissions on the folder</span>
+    <span class="k">try</span>
+        <span class="nb">do shell script</span> <span class="s2">&quot;chown -R &quot;</span> <span class="o">&amp;</span> <span class="nv">ADUserName</span> <span class="o">&amp;</span> <span class="s2">&quot; /Users/&quot;</span> <span class="o">&amp;</span> <span class="nv">ADUserName</span> <span class="nv">with</span> <span class="nv">administrator</span> <span class="nv">privileges</span>
+    <span class="nb">on</span> <span class="k">error</span>
+        <span class="nb">display dialog</span> <span class="s2">&quot;Something went wrong.  Sorry.</span>
+<span class="s2"> It may be a typo, or I can&#39;t find the name in A.D.&quot;</span>
+        <span class="k">try</span>
+            <span class="nb">do shell script</span> <span class="s2">&quot;chgrp -R staff /Users/&quot;</span> <span class="o">&amp;</span> <span class="nv">ADUserName</span> <span class="nv">with</span> <span class="nv">administrator</span> <span class="nv">privileges</span>
+        <span class="nb">on</span> <span class="k">error</span>
+            <span class="nb">display dialog</span> <span class="s2">&quot;Something went wrong.  Sorry.</span>
+<span class="s2"> It may be a typo or I can&#39;t find the name in A.D.&quot;</span>
+        <span class="k">end</span> <span class="k">try</span>
 
-    -- Now we try to change the owner and group permissions on the folder
-    try
-        do shell script &quot;chown -R &quot; &amp; ADUserName &amp; &quot; /Users/&quot; &amp; ADUserName with administrator privileges
-    on error
-        display dialog &quot;Something went wrong.  Sorry.
- It may be a typo, or I can&#39;t find the name in A.D.&quot;
-        try
-            do shell script &quot;chgrp -R staff /Users/&quot; &amp; ADUserName with administrator privileges
-        on error
-            display dialog &quot;Something went wrong.  Sorry.
- It may be a typo or I can&#39;t find the name in A.D.&quot;
-        end try
+    <span class="k">end</span> <span class="k">try</span>
 
-    end try
+    <span class="nb">display dialog</span> <span class="s2">&quot;Successfully migrated &quot;</span> <span class="o">&amp;</span> <span class="nv">ADUserName</span>
 
-    display dialog &quot;Successfully migrated &quot; &amp; ADUserName
-
-end tell
+<span class="k">end</span> <span class="k">tell</span>
 </code></pre></div>
 <ul>
-<li><a href="https://mackmike.github.io/technical-writing-portfolio-site/assets/pdfs/code/migrate-user-tool-original.applescript">Download Original AppleScript</a></li>
+<li><a href="../../assets/pdfs/code/migrate-user-tool-original.applescript">Download Original AppleScript</a></li>
 </ul>
 <h2 id="comparison-value">Comparison Value</h2>
 <p>Including both the original and revised scripts demonstrates the value of this sample for editing and documentation. It shows how improvements to technical writing can strengthen an internal administrative tool by making it easier to understand, safer to use, and easier to maintain.</p>
