@@ -2052,7 +2052,7 @@
 <li>Jamf Pro <strong>Last Inventory Update</strong></li>
 <li>FileVault status</li>
 <li>recent policy failures</li>
-<li>recent lifecycle events such as erase, upgrade, hardware repair, or reenrollment</li>
+<li>recent lifecycle events such as erase, upgrade, hardware repair, or re-enrollment</li>
 </ul>
 <p>If available, also collect:</p>
 <ul>
@@ -2114,7 +2114,7 @@
     Q1 -- No --&gt; A1["Stale check-in and stale inventory: likely lost management connectivity or broken enrollment"]
     A1 --&gt; A2["Steps 2-3: Validate MDM enrollment and command behavior"]
     A2 --&gt; A3{"Is the MDM relationship broken?"}
-    A3 -- Yes --&gt; Reenroll["Step 5: Re-enroll using the approved workflow"]
+    A3 -- Yes --&gt; Re-enroll["Step 5: Re-enroll using the approved workflow"]
     A3 -- No --&gt; Controls
 
     Q1 -- Yes --&gt; Q2{"Is Last Inventory Update current?"}
@@ -2128,7 +2128,7 @@
     C1 --&gt; Controls["Step 4: Check the failed control and apply the least disruptive fix"]
 
     Controls --&gt; Validate["Step 6: Validate that local state and Jamf data match"]
-    Reenroll --&gt; Validate
+    Re-enroll --&gt; Validate
 
     Validate --&gt; Q3{"Is compliance restored?"}
     Q3 -- Yes --&gt; Done(["Close the issue"])
@@ -2263,7 +2263,7 @@
 <ul>
 <li>review the escrow workflow</li>
 <li>trigger the organization’s standard escrow remediation process</li>
-<li>do not assume full reenrollment is required unless escrow remediation fails and the MDM relationship is also unhealthy</li>
+<li>do not assume full re-enrollment is required unless escrow remediation fails and the MDM relationship is also unhealthy</li>
 </ul>
 <h3 id="configuration-profiles">Configuration profiles</h3>
 <p>In Jamf Pro, confirm that required profiles are installed and current.</p>
@@ -2404,16 +2404,16 @@
 <p>Before removing anything, verify:</p>
 <ul>
 <li>whether the Mac is assigned to Automated Device Enrollment</li>
-<li>whether the user can complete setup steps if reenrollment requires user interaction</li>
+<li>whether the user can complete setup steps if re-enrollment requires user interaction</li>
 <li>whether FileVault recovery and escrow information is preserved according to policy</li>
 <li>whether security tools or certificates are removed and must be restored</li>
 </ul>
 <blockquote>
-<p>⚠️ If your environment uses Automated Device Enrollment as the standard trusted path, a full erase-and-reprovision may be preferred over manual cleanup and reenrollment. Follow local policy.</p>
+<p>⚠️ If your environment uses Automated Device Enrollment as the standard trusted path, a full erase-and-reprovision may be preferred over manual cleanup and re-enrollment. Follow local policy.</p>
 </blockquote>
 <details class="note">
 <summary>Recommended re-enrollment approach</summary>
-<p>Use the organization’s approved reenrollment workflow. In general:</p>
+<p>Use the organization’s approved re-enrollment workflow. In general:</p>
 <ol>
 <li>
 <p><strong>Document the current state</strong></p>
@@ -2479,7 +2479,7 @@
 <li>persistent Jamf policy or package failure</li>
 <li>FileVault or escrow issues that do not respond to approved recovery steps</li>
 <li>infrastructure or APNs communication issues</li>
-<li>repeated reenrollment failure</li>
+<li>repeated re-enrollment failure</li>
 <li>compliance integration issues outside Jamf Pro</li>
 </ul>
 <p><strong>Escalation checklist</strong></p>
