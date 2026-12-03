@@ -2345,7 +2345,7 @@
 <ul>
 <li>fails to connect to the company VPN during certificate-based authentication</li>
 <li>repeatedly prompts for a certificate or credentials</li>
-<li>appears to have lost access after reenrollment, password reset, reimage, or profile update</li>
+<li>appears to have lost access after re-enrollment, password reset, reimage, or profile update</li>
 <li>is missing the expected client certificate in Keychain Access</li>
 <li>appears correctly enrolled but cannot authenticate to VPN resources</li>
 </ul>
@@ -2373,7 +2373,7 @@
 <li>recent check-in or inventory timestamp</li>
 <li>current VPN client or configuration name</li>
 <li>certificate name, if known</li>
-<li>recent lifecycle events such as reenrollment, password reset, reimage, profile update, or OS update</li>
+<li>recent lifecycle events such as re-enrollment, password reset, reimage, profile update, or OS update</li>
 </ul>
 <p>If available, also collect:</p>
 <ul>
@@ -2425,10 +2425,10 @@
     Retry -- Yes --&gt; Done(["Resolved"])
     Retry -- No --&gt; Broken{"Step 7: Management relationship broken?"}
 
-    Broken -- Yes --&gt; Reenroll["Re-enroll using the approved workflow"]
+    Broken -- Yes --&gt; Re-enroll["Re-enroll using the approved workflow"]
     Broken -- No --&gt; Esc
 
-    Reenroll --&gt; Retry2{"VPN connects?"}
+    Re-enroll --&gt; Retry2{"VPN connects?"}
     Retry2 -- Yes --&gt; Done
     Retry2 -- No --&gt; Esc
 
@@ -2643,7 +2643,7 @@
 <li>whether FileVault and recovery workflows are preserved according to policy</li>
 </ul>
 <h3 id="recommended-re-enrollment-approach">Recommended Re-enrollment Approach</h3>
-<p>Use the organization’s approved reenrollment workflow. In general:</p>
+<p>Use the organization’s approved re-enrollment workflow. In general:</p>
 <ol>
 <li>Document the current state</li>
 <li>serial number</li>
@@ -2680,7 +2680,7 @@
 <li>persistent identity mapping problem</li>
 <li>VPN gateway rejection despite correct local certificate and profile state</li>
 <li>broad profile deployment or management failure</li>
-<li>repeated reenrollment failure</li>
+<li>repeated re-enrollment failure</li>
 <li>infrastructure issues affecting certificate, identity, or VPN services</li>
 </ul>
 <h2 id="escalation-checklist">Escalation Checklist</h2>
@@ -2698,7 +2698,7 @@
 <li>exact VPN symptom or error</li>
 <li>screenshots, if available</li>
 <li>remediation steps already performed</li>
-<li>recent lifecycle changes such as password reset, reenrollment, reimage, or OS update</li>
+<li>recent lifecycle changes such as password reset, re-enrollment, reimage, or OS update</li>
 </ul>
 <h2 id="summary">Summary</h2>
 <p>When a managed Mac fails certificate-based VPN authentication:</p>
