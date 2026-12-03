@@ -1,50 +1,23 @@
-# Managed macOS Onboarding Guide
+# Managed Mac Onboarding Guide
 
-**One-sentence summary:**  
-End-user onboarding documentation that helps employees set up and begin using a company-managed Mac with minimal IT assistance.
+**Type:** End-user quick-start guide · **Audience:** New hires and contractors receiving a company-managed Mac · **Tools:** Markdown, MkDocs, Mermaid
 
-## Overview
-This project is a quick-start guide for employees receiving a managed Mac in an enterprise environment. It walks users through the initial setup process, including device onboarding, Wi-Fi connection, authentication, secure access, application use, and basic troubleshooting. The guide was written for non-technical users and designed to support a smooth onboarding experience while reducing early support needs.
+**Origin:** A simplified version of the onboarding guide I wrote as a macOS engineer at BlackRock. Company-specific details are replaced with generic ones.
 
-## Audience
-- New hires receiving a company-managed Mac
-- Non-technical employees
-- Contractors working in an enterprise environment
+[Read the guide](managed-mac-onboarding-guide.md){ .md-button .md-button--primary } [View the Markdown source](https://github.com/MackMike/technical-writing-portfolio-site/blob/main/docs/projects/managed-mac-onboarding-guide.md){ .md-button }
 
-## Documentation Goal
-The goal of this documentation is to help end users complete initial Mac setup tasks quickly, correctly, and with confidence. It supports a logical onboarding flow, reduces uncertainty during setup, and enables users to begin productive work with minimal assistance from IT support.
+## Context
 
-## What This Sample Demonstrates
-- End-user technical writing
-- Task-based onboarding documentation
-- Clear, accessible instruction design
-- Writing for non-technical audiences
-- Concise troubleshooting support
+A new employee's first hour with a managed Mac decides whether they start working or start a support ticket. Setup moves through Wi-Fi, a company sign-in, MFA, automated enrollment, VPN, and Microsoft 365. The person doing it usually can't tell which steps are theirs and which happen on their own.
 
-## Tools / Methods
-- Markdown
-- GitHub
-- MkDocs
-- Technical writing best practices
-- Task-based end-user documentation principles
+## Constraints
 
-## Challenges / Writing Considerations
-- This guide was written for end users rather than administrators, so the content needed to stay clear and accessible without losing accuracy. 
-- It also needed to remain broadly applicable across enterprise macOS environments that may use different tools, authentication methods, and security configurations. 
-- Because this is a quick-start guide, the writing had to balance brevity with usability by focusing on the most important setup steps, likely questions, and common issues without overwhelming the reader.
+The readers aren't technical, and they're usually setting up alone. The BlackRock original went further: it walked users through Office 365 setup and MFA authentication step by step. A portfolio version couldn't depend on one company's tools, so it had to stay accurate while working for any managed Mac environment.
 
-## Deliverables
-- Quick-start onboarding guide
-- Structured setup instructions
-- Basic troubleshooting content
+## Decisions
 
-## Outcome / Why It Matters
-This sample demonstrates the ability to translate enterprise IT onboarding workflows into clear, user-focused documentation for non-technical audiences. It shows strong audience awareness, task-based organization, and the ability to create concise documentation that improves user confidence and reduces avoidable support requests.
+I cut the guide down to what the new hire does themselves, and I called out what they should leave alone: the waits while managed setup finishes, and the network they don't need yet. An estimated setup time and a "Setup at a Glance" flowchart at the top tell readers how long setup takes and where they are in it. A security note says up front that IT never asks for passwords or MFA codes. The guide ends with a readiness checklist, then shows readers how to find their serial number, so a user who does need help already has what the Help Desk will ask for first.
 
-## View the Project
-- **View final sample:** [Getting Started with Your Managed Mac](https://mackmike.github.io/technical-writing-portfolio-site/projects/managed-mac-onboarding-guide/)
-- **View Markdown/source:** [Managed Mac Onboarding Guide](https://github.com/MackMike/technical-writing-portfolio-site/blob/main/docs/projects/managed-mac-onboarding-guide.md)
-- **View repository:** [GitHub Repository](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio)
+## Result
 
-## Related Skills
-Technical writing, end-user documentation, onboarding documentation, task-based writing, troubleshooting documentation
+At BlackRock, every employee who received a new MacBook used the original guide. This version applies the same approach in about 1,500 words: a new hire can finish setup in 20–30 minutes, and knows what to do if a step fails.
