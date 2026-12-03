@@ -4,7 +4,7 @@
 
 **Origin:** Based on a recurring problem I supported as a macOS engineer at BlackRock.
 
-[Read the article](vpn-certificate-troubleshooting-managed-macos.md){ .md-button .md-button--primary } [View the Markdown source](https://github.com/MackMike/technical-writing-portfolio-site/blob/main/docs/projects/vpn-certificate-troubleshooting-managed-macos.md){ .md-button }
+[Read the article](vpn-certificate-troubleshooting-managed-macos.md){ .md-button .md-button--primary } [View the Markdown source](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio/blob/main/docs/projects/vpn-certificate-troubleshooting-managed-macos.md){ .md-button }
 
 ## Context
 
