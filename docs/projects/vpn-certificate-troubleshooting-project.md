@@ -1,50 +1,23 @@
-# KB Article: Troubleshooting VPN Certificate Issues on Managed macOS Devices
+# Troubleshooting VPN Certificate Issues on Managed macOS Devices
 
-**One-sentence summary:**  
-Internal knowledge base article that helps IT support teams diagnose and remediate certificate-related VPN connection failures on managed macOS devices.
+**Type:** Internal KB article · **Audience:** Help Desk, desktop support, and Mac engineers · **Tools:** Markdown, MkDocs
 
-## Overview
-This project is an internal IT knowledge base article for troubleshooting VPN connection failures caused by certificate-related issues on company-managed Macs. The article guides support teams through practical validation and remediation steps, including confirming management status, checking certificate presence and trust, reviewing VPN profile configuration, comparing local state with management data, validating user identity alignment, and determining when re-enrollment or escalation is appropriate. It was written to support consistent triage and faster resolution of authentication and access issues in enterprise macOS environments.
+**Origin:** Based on a recurring problem I supported as a macOS engineer at BlackRock.
 
-## Audience
-- macOS device management engineers
-- Desktop support technicians
-- Help Desk teams
+[Read the article](vpn-certificate-troubleshooting-managed-macos.md){ .md-button .md-button--primary } [View the Markdown source](https://github.com/MackMike/technical-writing-portfolio-site/blob/main/docs/projects/vpn-certificate-troubleshooting-managed-macos.md){ .md-button }
 
-## Documentation Goal
-The goal of this documentation is to help internal support teams diagnose certificate-based VPN failures efficiently and follow clear remediation steps. It is intended to improve troubleshooting consistency, reduce unnecessary escalations, and shorten time to resolution for managed macOS devices that lose secure remote access.
+## Context
 
-## What This Sample Demonstrates
-- Internal knowledge base writing
-- Technical troubleshooting documentation
-- Remediation-focused procedural writing
-- Writing for enterprise IT support audiences
-- Clear organization of authentication and access workflows
+Certificate-based VPN fails abruptly. When a Mac's certificate expires or doesn't renew, the user loses remote access and opens a ticket. The hardest cases were self-reinforcing: renewing the certificate could require the VPN or the corporate network, the very access the user had just lost.
 
-## Tools / Methods
-- Markdown
-- MkDocs
-- GitHub
-- Version-controlled documentation workflow
-- Internal knowledge base documentation practices
+## Constraints
 
-## Challenges / Writing Considerations
-* This article was written for a technical internal audience, so it needed to be concise, efficient, and immediately useful during support work.
-* A key writing challenge was organizing a troubleshooting workflow that accounts for multiple overlapping failure domains, including certificate state, management health, VPN profile configuration, identity alignment, and broader infrastructure dependencies.
-* The content also needed to reflect realistic enterprise macOS support workflows while remaining broadly applicable across managed environments using certificate-based VPN authentication.
+A failed VPN connection can come from several places at once: the certificate itself, the Mac's management status, the VPN profile, a mismatch between the user and the certificate, or the network infrastructure. Readers range from Help Desk staff to engineers, and different companies use different VPN clients and certificate services, so the article couldn't rely on one vendor's screens.
 
-## Deliverables
-- Internal knowledge base article
-- Structured troubleshooting workflow
-- Practical remediation and escalation guidance
+## Decisions
 
-## Outcome / Why It Matters
-This sample demonstrates the ability to create effective internal support documentation for enterprise macOS environments, particularly where access, identity, and security workflows intersect. It shows how technical writing can improve troubleshooting consistency, support faster remediation, and present certificate- and VPN-related support workflows in a clear, usable format for IT teams.
+The article opens with the common failure areas, so readers can place the problem before they start following steps. The checks then work outward from the device: is it still managed, is the certificate there and valid, is the profile right, does local state match what management reports, and does the certificate match the user. Before retrying a renewal, readers confirm that the renewal service is reachable from where the Mac is. Standard fixes are collected in one section, re-enrollment has its own entry criteria, and an escalation checklist ends the article.
 
-## View the Project
-- **View final sample:** [Troubleshoot VPN Certificate Issues on Managed macOS Devices](https://mackmike.github.io/technical-writing-portfolio-site/projects/vpn-certificate-troubleshooting-managed-macos/)
-- **View Markdown/source:** [`vpn-certificate-troubleshooting-managed-macos.md`](https://github.com/MackMike/technical-writing-portfolio-site/blob/main/docs/projects/vpn-certificate-troubleshooting-managed-macos.md)
-- **View repository:** [GitHub Repository](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio)
+## Result
 
-## Related Skills
-Technical writing, knowledge base writing, troubleshooting documentation, internal IT documentation, enterprise macOS documentation
+At BlackRock, knowledge base articles like this one reduced our ticket count. This version gives a support technician one path from "VPN won't connect" to either a fix or a complete escalation.
