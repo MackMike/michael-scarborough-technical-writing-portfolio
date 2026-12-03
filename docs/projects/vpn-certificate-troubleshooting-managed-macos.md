@@ -1,5 +1,7 @@
 # Troubleshooting VPN Certificate Issues on Managed macOS Devices
 
+> 📁 **Portfolio sample.** [About this sample](vpn-certificate-troubleshooting-project.md): where it came from and the decisions behind it.
+
 This article describes how to diagnose and remediate certificate-related VPN connection failures on managed macOS devices. Use it to determine whether the issue is caused by missing or expired certificates, failed profile deployment, a broken MDM state, an identity mismatch, a stale VPN configuration, or a broader certificate or network access problem.
 
 ## Audience
