@@ -23,15 +23,15 @@ Technical writer and editor who brings nearly eight years of hands-on enterprise
 * **Migrate User Administrative Tool:** administrator guide, plus edited prompts, warnings, comments, and error handling for an AppleScript tool. [View the project](projects/migration-tool-project.md)
 * **DITA Sample: Managed Mac Onboarding:** the onboarding guide restructured into concept, task, reference, and troubleshooting topics with a DITA map, published to HTML5. [View the project](projects/dita-managed-mac-onboarding.md)
 * **Reading List API documentation:** developer documentation for a fictional REST API, built with an OpenAPI-first, docs-as-code workflow and tested against a Prism mock server. [View the project](projects/reading-list-api-project.md)
-* **Contributor, Center for Internet Security (CIS) macOS Benchmarks:** contributed technical documentation and security configuration guidance for several benchmarks, including macOS 27 Golden Gate.
+* **Contributor, Center for Internet Security (CIS) macOS Benchmarks:** technical documentation and security configuration guidance for several benchmarks. Named contributor in the macOS 26 Tahoe Benchmark; currently contributing to macOS 27 Golden Gate.
 
 ## Selected Experience
 
 ### Technical Editor (Volunteer), Apache Software Foundation
 **July 2024–Present**
 
-* Edit OpenOffice user documentation for clarity, consistency, and technical accuracy, focusing on Calc, Draw, and Impress user guides.
-* Improved the readability and editorial quality of the Calc 4.1, Draw 4.1, and Impress 4.1 user guides to support task completion and user understanding.
+* Edit OpenOffice user documentation for clarity, consistency, and technical accuracy, focusing on the Calc, Math, Draw, and Impress user guides.
+* Improved the readability and editorial quality of the Calc 4.1, Math 4.1, Draw 4.1, and Impress 4.1 user guides to support task completion and user understanding.
 * Acknowledged by name for contributions in the published Apache OpenOffice user guides.
 
 ### Contract Writer and Content Reviewer, Outlier AI, Mercor, and Micro1
