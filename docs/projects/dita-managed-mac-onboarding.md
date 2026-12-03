@@ -4,7 +4,7 @@
 
 **Origin:** My first DITA project, written for this portfolio by converting my [Markdown onboarding guide](managed-mac-onboarding-guide.md).
 
-[Read the published HTML output](../assets/pdfs/dita/managed-mac-onboarding/out/index.html){ .md-button .md-button--primary } [About the DITA set](dita-managed-mac-onboarding-guide.md){ .md-button } [View the DITA source](https://github.com/MackMike/technical-writing-portfolio-site/tree/main/docs/assets/pdfs/dita/managed-mac-onboarding){ .md-button }
+[Read the published HTML output](../assets/pdfs/dita/managed-mac-onboarding/out/index.html){ .md-button .md-button--primary } [About the DITA set](dita-managed-mac-onboarding-guide.md){ .md-button } [View the DITA source](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio/tree/main/docs/assets/pdfs/dita/managed-mac-onboarding){ .md-button }
 
 ## Context
 
