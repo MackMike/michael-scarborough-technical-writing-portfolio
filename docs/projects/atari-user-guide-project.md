@@ -1,61 +1,23 @@
-# Atari User Guide Markdown Project
+# Atari Home Computer User Guide
 
-**One-sentence summary:**  
-Editing and rewrite sample that applies technical writing principles and Markdown to improve an Atari user guide for modern readers inheriting legacy computer hardware.
+**Type:** Rewrite of a user guide · **Audience:** Someone inheriting a vintage Atari computer system · **Tools:** Markdown, MacDown
 
-## Overview
-This project revises an existing user guide for an Atari home computer system and related peripherals using technical writing and editing principles. The guide was rewritten to provide clearer step-by-step instructions for hardware setup, basic operating system tasks, and troubleshooting, while making aging technology more accessible to readers familiar with modern computers. It also served as a practical project for learning and applying Markdown in a documentation context.
+**Origin:** A rewrite of "My Atari Primer," a guide I wrote for my own Atari system before I studied technical writing. Both versions are included.
 
-## Audience
-- People inheriting an Atari computer system and related materials
-- Readers familiar with modern computers but not legacy systems
-- Hiring managers and portfolio reviewers evaluating editing and rewrite work
+[Read the rewritten guide](atari-user-guide.md){ .md-button .md-button--primary } [View the original primer (PDF)](../assets/pdfs/original-atari-user-guide.pdf){ .md-button }
 
-## Documentation Goal
-The goal of this project was to transform an earlier, non-technical draft into a more usable, structured, and task-oriented guide. The documentation helps readers understand how to set up and use older computer hardware while reducing confusion around outdated terminology, media formats, and device behavior.
+## Context
 
-## What This Sample Demonstrates
-- Technical editing and content revision
-- Rewriting for clarity and usability
-- Applying technical writing principles to legacy content
-- Markdown-based documentation development
-- Writing for users unfamiliar with older technology
+I own the Atari home computer and peripherals this guide describes. Someday they may end up with someone who knows nothing about them. I wrote the original primer for that person, but I wrote it before I'd studied technical writing. Rewriting it was a way to apply what I've learned to my own earlier work, and to show the difference.
 
-## Editing Focus
-- Clarity
-- Consistency
-- Structure
-- Grammar and style corrections
-- Terminology improvements
-- Usability improvements
+## Constraints
 
-## Tools / Methods
-- Markdown
-- MacDown
-- Side-by-side editing and comparison
-- Technical writing principles
-- Usability-focused content revision
+The reader knows modern computers but not cassette storage, floppy disks, drive numbering, or bulletin board systems. The equipment is decades old, so a mistake during setup could damage it, which means safety information has to come before the first power-on. I was also learning Markdown while I rewrote the guide.
 
-## Challenges / Writing Considerations
-* A key challenge in this project was rewriting existing content while learning Markdown.
-* The guide also needed to support users who may not understand older computing concepts such as cassette-based storage, floppy disks, drive lettering, and hardware-specific device behavior. 
-* Another consideration was deciding when to use supplemental images to support setup and orientation without allowing visuals to replace clear written instructions. The revision work focused on replacing overly wordy, loosely structured content with concise, organized sections, and clearer explanations of unfamiliar terms.
+## Decisions
 
-## Deliverables
-- Revised Atari user guide in Markdown
-- Step-by-step setup instructions
-- Basic OS command guidance
-- Troubleshooting content
-- Before-and-after editing comparison
+I replaced the original's long, loosely organized prose with sections in task order: safety, this specific system, setup, operation, and further exploration. Unfamiliar terms get plain explanations where they appear, plus a glossary at the end. I cut background detail that didn't help the reader set up or use the system, and used images to help readers find ports and devices, without letting the pictures replace the written steps.
 
-## Outcome / Why It Matters
-This sample demonstrates how editing and rewriting can significantly improve the usability of existing documentation. It shows my ability to restructure content, reduce unnecessary background detail, clarify terminology, and create reader-focused documentation for a niche technical subject. It also reflects my ability to learn new documentation tools while applying core technical communication principles.
+## Result
 
-## View the Project
-- **View final sample:** [Atari Home Computer and Peripherals User Guide](https://mackmike.github.io/technical-writing-portfolio-site/projects/atari-user-guide/)
-- **View Markdown/source:** [Atari Home Computer and Peripherals User Guide Source](https://github.com/MackMike/technical-writing-portfolio-site/blob/main/docs/projects/atari-user-guide.md)
-- **View unedited original guide:** [My Atari Primer](https://mackmike.github.io/technical-writing-portfolio-site/assets/pdfs/original-atari-user-guide.pdf)
-- **View repository:** [GitHub Repository](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio)
-
-## Related Skills
-Technical editing, content revision, Markdown, end-user documentation, usability editing
+Read next to the original primer, the guide shows what studying the discipline changed in my writing. It's also a guide the next owner of this equipment can actually use.
