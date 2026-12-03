@@ -4,7 +4,7 @@
 
 **Origin:** A fictional API I designed and documented for this portfolio. It was my first API documentation project.
 
-[Read the API docs](reading-list-api/index.md){ .md-button .md-button--primary } [View the OpenAPI specification](https://github.com/MackMike/technical-writing-portfolio-site/blob/main/docs/projects/reading-list-api/reading-list-api.yaml){ .md-button }
+[Read the API docs](reading-list-api/index.md){ .md-button .md-button--primary } [View the OpenAPI specification](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio/blob/main/docs/projects/reading-list-api/reading-list-api.yaml){ .md-button }
 
 ## Context
 
