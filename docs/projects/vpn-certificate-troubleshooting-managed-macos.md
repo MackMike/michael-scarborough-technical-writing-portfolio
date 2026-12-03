@@ -16,7 +16,7 @@ Use this workflow when a managed Mac:
 
 - fails to connect to the company VPN during certificate-based authentication
 - repeatedly prompts for a certificate or credentials
-- appears to have lost access after reenrollment, password reset, reimage, or profile update
+- appears to have lost access after re-enrollment, password reset, reimage, or profile update
 - is missing the expected client certificate in Keychain Access
 - appears correctly enrolled but cannot authenticate to VPN resources
 
@@ -46,7 +46,7 @@ Collect the following:
 - recent check-in or inventory timestamp
 - current VPN client or configuration name
 - certificate name, if known
-- recent lifecycle events such as reenrollment, password reset, reimage, profile update, or OS update
+- recent lifecycle events such as re-enrollment, password reset, reimage, profile update, or OS update
 
 If available, also collect:
 
@@ -101,10 +101,10 @@ flowchart TD
     Retry -- Yes --> Done(["Resolved"])
     Retry -- No --> Broken{"Step 7: Management relationship broken?"}
 
-    Broken -- Yes --> Reenroll["Re-enroll using the approved workflow"]
+    Broken -- Yes --> Re-enroll["Re-enroll using the approved workflow"]
     Broken -- No --> Esc
 
-    Reenroll --> Retry2{"VPN connects?"}
+    Re-enroll --> Retry2{"VPN connects?"}
     Retry2 -- Yes --> Done
     Retry2 -- No --> Esc
 
@@ -359,7 +359,7 @@ Before removing anything, verify:
 
 ### Recommended Re-enrollment Approach
 
-Use the organization’s approved reenrollment workflow. In general:
+Use the organization’s approved re-enrollment workflow. In general:
 
 1. Document the current state
    - serial number
@@ -395,7 +395,7 @@ Escalate after standard remediation only if the issue remains in one of the foll
 - persistent identity mapping problem
 - VPN gateway rejection despite correct local certificate and profile state
 - broad profile deployment or management failure
-- repeated reenrollment failure
+- repeated re-enrollment failure
 - infrastructure issues affecting certificate, identity, or VPN services
 
 ## Escalation Checklist
@@ -414,7 +414,7 @@ Include:
 - exact VPN symptom or error
 - screenshots, if available
 - remediation steps already performed
-- recent lifecycle changes such as password reset, reenrollment, reimage, or OS update
+- recent lifecycle changes such as password reset, re-enrollment, reimage, or OS update
 
 ## Summary
 
