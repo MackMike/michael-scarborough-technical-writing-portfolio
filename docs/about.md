@@ -7,7 +7,7 @@ Documentation became central to my engineering work. At BlackRock and earlier at
 ## What I Do Now
 
 - **Technical editing:** I volunteer as a Technical Editor for Apache OpenOffice documentation, where I review and revise user guide content for clarity, consistency, usability, and technical accuracy.
-- **Security documentation:** I contribute to the CIS macOS Benchmarks, including macOS 26 Tahoe.
+- **Security documentation:** I'm a named contributor to the CIS macOS 26 Tahoe Benchmark and continue to contribute to later editions, including macOS 27 Golden Gate.
 - **Content review:** I take short-term contracts reviewing and editing content, including AI-generated text and a user manual edited to a client standards guide.
 - **Portfolio work:** I maintain writing samples in Markdown, introductory DITA XML (published to HTML5 with the DITA Open Toolkit), and OpenAPI-based API documentation. I have also completed Scriptorium's *Introduction to DITA* course.
 
