@@ -1,5 +1,7 @@
 # DITA Sample: Getting Started with Your Managed Mac
 
+> 📁 **Portfolio sample.** [About this sample](dita-managed-mac-onboarding.md): where it came from and the decisions behind it.
+
 ## Overview
 
 This sample presents a DITA-based adaptation of an end-user macOS onboarding guide for employees receiving a company-managed Mac. The original documentation was written as a linear Markdown guide. This version restructures the same onboarding scenario into a modular DITA documentation set using separate topic types and a DITA map.
