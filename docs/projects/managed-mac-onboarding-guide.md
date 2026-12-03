@@ -10,8 +10,9 @@ This guide helps you set up and begin using your company-managed Mac. It covers 
 
 By the end of this guide, you can:
 
-* Sign in to your Mac with your company account
 * Connect to Wi-Fi
+* Enroll your Mac in company management
+* Sign in to your Mac with your company account
 * Complete MFA using your approved iOS authentication app
 * Allow automated enrollment and setup to finish
 * Connect to Zscaler
@@ -27,7 +28,8 @@ The diagram below shows the order of the main setup tasks. Each step is explaine
 ```mermaid
 flowchart TD
     A["Turn on the Mac"] --> B["Connect to Wi-Fi"]
-    B --> C["Sign in with your company account"]
+    B --> R["Enroll on the Remote Management screen"]
+    R --> C["Sign in with your company account"]
     C --> D{"Prompted for MFA?"}
     D -- Yes --> E["Approve on your iOS device"]
     D -- No --> F
@@ -62,45 +64,65 @@ Before starting setup, make sure you have:
 
 ## Turn On the Mac and Begin Setup
 
-When you turn on a new or reissued company-managed Mac, it may automatically enroll in your organization’s device management system during setup.
+When you turn on a new or reissued company-managed Mac, the Setup Assistant walks you through a series of setup screens. Once the Mac is online, it checks whether it belongs to your company and enrolls in your company's device management system.
 
 In many enterprise environments, this process is supported by Apple Business Manager and a management platform such as Jamf.
 
 1. Connect the computer to a power source using the provided adapter
 2. Turn on the Mac
-3. Follow the setup screens until prompted to connect to Wi-Fi or sign in
-4. Allow automated enrollment and configuration to begin
+3. Choose your language and your country or region, then select **Continue**
 
-> ℹ️ During this process, your Mac may automatically apply company settings, security controls, and required configurations.
+> ℹ️ Your IT team may skip some setup screens for you, so you might not see every screen described in this guide.
 
 ---
 
 ## Connect to Wi-Fi
 
-To continue setup, your Mac must be connected to the internet.
+Your Mac must be connected to the internet before it can enroll in company management.
 
-1. Select the **Wi-Fi** icon in the menu bar
-2. Choose an available network
+On the **Wi-Fi Network** setup screen:
+
+1. Select an available network
 
     * This can be your home Wi-Fi or another trusted network
-3. Enter the password if prompted
-4. Confirm that the Wi-Fi icon shows an active connection
+
+2. Enter the network password if prompted
+3. Select **Continue**
 
 > ℹ️ You do not need to connect to the company network yet.
+
+> ℹ️ If your Mac is connected to a wired network, this screen may not appear.
+
+---
+
+## Enroll Your Mac in Company Management
+
+After the Mac connects to the internet, it checks whether it belongs to your company. If it does, the **Remote Management** screen appears and shows that your organization can automatically configure your Mac.
+
+1. Read the screen, then select **Continue** or **Enroll**
+2. If prompted, sign in with your company email address and password, and complete MFA
+
+    * See [Complete MFA Using Your iOS Device](#complete-mfa-using-your-ios-device)
+
+3. Follow the remaining setup screens
+
+> ⚠️ **Important:** If the **Remote Management** screen does not appear, do not finish setup on your own. Contact your IT team. Without enrollment, your Mac does not receive company settings, apps, or access.
 
 ---
 
 ## Sign In with Your Company Account
 
-After enrollment or at the login screen:
+When setup is complete, sign in with your company account. Depending on how your company configured your Mac, you sign in on a setup screen or at the login window.
 
 1. Enter your company email address and password
 
     * Example: `jbob@mycompany.com`
+
 2. If prompted, sign in with your Microsoft 365 account
 3. Wait for the desktop to load
 
 > ℹ️ Your Mac login may be linked to your Microsoft 365 account.
+
 > ⏳ The first login may take longer than usual while setup completes.
 
 ---
@@ -129,7 +151,7 @@ After signing in, your Mac may continue applying company settings in the backgro
 
 This may include:
 
-* Device enrollment through Apple Business Manager and Jamf
+* Company configuration profiles from Jamf
 * Security configuration
 * Application installation
 * Microsoft Office app installation
