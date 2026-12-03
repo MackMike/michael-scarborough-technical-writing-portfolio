@@ -1,5 +1,7 @@
 # Reading List API
 
+> 📁 **Portfolio sample.** [About this sample](../reading-list-api-project.md): where it came from and the decisions behind it.
+
 The Reading List API lets you keep a personal catalog of books and track your progress through each one. You can add a book, look one up by its ID, and list your books filtered by reading status.
 
 !!! note "This is a fictional API"
