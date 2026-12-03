@@ -1,7 +1,7 @@
 ## Professional Summary
 Technical writer and editor who brings nearly eight years of hands-on enterprise macOS engineering to user and administrator documentation. Documented that engineering work throughout, then spent more than two years building a dedicated writing practice: Apache OpenOffice technical editing, CIS macOS Benchmark contributions, and a public portfolio built with Markdown, Git, GitHub, MkDocs, and DITA. Writes task-based user guides, administrator documentation, knowledge base articles, and troubleshooting content for end users and IT teams, using a docs-as-code workflow and working within Agile engineering teams.
 
-[Download PDF Resume](../assets/pdfs/scarborough-resume.pdf)
+[Download PDF Resume](assets/pdfs/scarborough-resume.pdf)
 
 ## Core Skills
 
@@ -17,12 +17,12 @@ Technical writer and editor who brings nearly eight years of hands-on enterprise
 
 ## Projects and Contributions
 
-* **Getting Started with Your Managed Mac:** end-user quick-start guide for non-technical employees. Includes setup and troubleshooting flowcharts (Mermaid). [View the project](https://mackmike.github.io/technical-writing-portfolio-site/projects/managed-mac-onboarding/)
-* **Troubleshooting Compliance Failures on Jamf-Managed Macs:** knowledge base article for IT support and engineering teams, organized by symptom with a decision-flow diagram. [View the project](https://mackmike.github.io/technical-writing-portfolio-site/projects/jamf-managed-mac-compliance-troubleshooting/)
-* **Troubleshooting VPN Certificate Issues on Managed macOS Devices:** knowledge base article for support teams with step-by-step remediation and escalation criteria. [View the project](https://mackmike.github.io/technical-writing-portfolio-site/projects/vpn-certificate-troubleshooting-project/)
-* **Migrate User Administrative Tool:** administrator guide, plus edited prompts, warnings, comments, and error handling for an AppleScript tool. [View the project](https://mackmike.github.io/technical-writing-portfolio-site/projects/migration-tool-project/)
-* **DITA Sample: Managed Mac Onboarding:** the onboarding guide restructured into concept, task, reference, and troubleshooting topics with a DITA map, published to HTML5. [View the project](https://mackmike.github.io/technical-writing-portfolio-site/projects/dita-managed-mac-onboarding/)
-* **Reading List API documentation:** developer documentation for a fictional REST API, built with an OpenAPI-first, docs-as-code workflow and tested against a Prism mock server. [View the project](https://mackmike.github.io/technical-writing-portfolio-site/projects/reading-list-api-project/)
+* **Getting Started with Your Managed Mac:** end-user quick-start guide for non-technical employees. Includes setup and troubleshooting flowcharts (Mermaid). [View the project](projects/managed-mac-onboarding.md)
+* **Troubleshooting Compliance Failures on Jamf-Managed Macs:** knowledge base article for IT support and engineering teams, organized by symptom with a decision-flow diagram. [View the project](projects/jamf-managed-mac-compliance-troubleshooting.md)
+* **Troubleshooting VPN Certificate Issues on Managed macOS Devices:** knowledge base article for support teams with step-by-step remediation and escalation criteria. [View the project](projects/vpn-certificate-troubleshooting-project.md)
+* **Migrate User Administrative Tool:** administrator guide, plus edited prompts, warnings, comments, and error handling for an AppleScript tool. [View the project](projects/migration-tool-project.md)
+* **DITA Sample: Managed Mac Onboarding:** the onboarding guide restructured into concept, task, reference, and troubleshooting topics with a DITA map, published to HTML5. [View the project](projects/dita-managed-mac-onboarding.md)
+* **Reading List API documentation:** developer documentation for a fictional REST API, built with an OpenAPI-first, docs-as-code workflow and tested against a Prism mock server. [View the project](projects/reading-list-api-project.md)
 * **Contributor, Center for Internet Security (CIS) macOS Benchmarks:** contributed technical documentation and security configuration guidance for several benchmarks, including macOS 27 Golden Gate.
 
 ## Selected Experience
@@ -66,7 +66,7 @@ Technical writer and editor who brings nearly eight years of hands-on enterprise
 * LinkedIn Learning (2025–2026): Business Writing Professional Certificate; Creating Technical Documentation with GitHub; Technical Writing Quick Start Guides; Performing User Experience Audits; Editing and Proofreading Made Simple, Creating API Documentation
 
 ## External Links
-* [Download PDF Resume](../assets/pdfs/scarborough-resume.pdf)
+* [Download PDF Resume](assets/pdfs/scarborough-resume.pdf)
 * [Portfolio](https://MackMike.github.io/technical-writing-portfolio-site/)
 * [LinkedIn](https://www.linkedin.com/in/miscarborough)
 * [GitHub](https://github.com/MackMike)
