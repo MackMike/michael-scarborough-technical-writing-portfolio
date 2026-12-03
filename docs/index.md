@@ -43,7 +43,7 @@ Three samples, about five minutes each, covering three kinds of work.
 
 ## How I work
 
-Every page on this site is written in Markdown, version-controlled in Git, built with MkDocs, and checked by the [Vale](https://vale.sh/) prose linter on every push. [See the source on GitHub](https://github.com/MackMike/technical-writing-portfolio-site).
+Every page on this site is written in Markdown, version-controlled in Git, built with MkDocs, and checked by the [Vale](https://vale.sh/) prose linter on every push. [See the source on GitHub](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio).
 
 **Tools:** Markdown, Git and GitHub, MkDocs, Mermaid, Vale, DITA and the DITA Open Toolkit, OpenAPI, Confluence, Jira, Microsoft Word.
 
