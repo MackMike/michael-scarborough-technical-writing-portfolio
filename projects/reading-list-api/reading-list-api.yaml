@@ -34,7 +34,7 @@ info:
     url: https://opensource.org/licenses/MIT
   contact:
     name: Michael Scarborough
-    url: https://MackMike.github.io/technical-writing-portfolio-site/
+    url: https://portfolio.macmike.net/
 
 servers:
   - url: http://127.0.0.1:4010
