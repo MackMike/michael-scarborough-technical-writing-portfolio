@@ -32,10 +32,10 @@ My deepest subject matter experience is in macOS and enterprise IT, but I enjoy 
 
 A few of my LinkedIn posts on how I think about technical writing:
 
-- [Audience Awareness — and Why It Matters](https://tinyurl.com/4x3vuh3j): designing documentation for readers with different levels of experience, context, and confidence.
-- [Documentation as User Support — and Why It Matters](https://tinyurl.com/4xrru9pv): how good documentation anticipates questions and reduces support tickets.
-- [Administrator Content — and Why It Matters](https://tinyurl.com/2rx58ahp): writing admin documentation that supports higher-impact decisions with clear scope, warnings, and outcomes.
-- [Confirmation Before Detail — and Why It Matters](https://tinyurl.com/4rw65rs2): structuring troubleshooting content so readers can quickly tell whether a procedure matches their issue.
+- [Audience Awareness — and Why It Matters](https://lnkd.in/p/ecrJ28yV): designing documentation for readers with different levels of experience, context, and confidence.
+- [Documentation as User Support — and Why It Matters](https://lnkd.in/p/e7QBQPjm): how good documentation anticipates questions and reduces support tickets.
+- [Administrator Content — and Why It Matters](https://lnkd.in/p/evyQ65cp): writing admin documentation that supports higher-impact decisions with clear scope, warnings, and outcomes.
+- [Confirmation Before Detail — and Why It Matters](https://lnkd.in/p/ej7YfamN): structuring troubleshooting content so readers can quickly tell whether a procedure matches their issue.
 
 ## Links
 
