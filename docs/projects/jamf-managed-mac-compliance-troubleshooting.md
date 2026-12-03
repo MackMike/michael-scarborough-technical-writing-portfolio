@@ -4,7 +4,7 @@
 
 **Origin:** Based on a common problem I supported as a macOS engineer at BlackRock: Macs that stopped reporting to Jamf Pro.
 
-[Read the article](jamf-managed-mac-compliance-troubleshooting-article.md){ .md-button .md-button--primary } [View the Markdown source](https://github.com/MackMike/technical-writing-portfolio-site/blob/main/docs/projects/jamf-managed-mac-compliance-troubleshooting-article.md){ .md-button }
+[Read the article](jamf-managed-mac-compliance-troubleshooting-article.md){ .md-button .md-button--primary } [View the Markdown source](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio/blob/main/docs/projects/jamf-managed-mac-compliance-troubleshooting-article.md){ .md-button }
 
 ## Context
 
