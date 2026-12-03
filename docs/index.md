@@ -1,71 +1,50 @@
 # Michael Scarborough
 
-## Technical Writer and Editor
+**Technical writer and editor.** I write the documentation people use to get something done: user guides, knowledge base articles, and administrator docs. I also edit published documentation for clarity and consistency.
 
-I write user guides, administrator documentation, knowledge base articles, and troubleshooting content for end users and technical teams.
+[Resume](resume.md){ .md-button .md-button--primary } [LinkedIn](https://www.linkedin.com/in/miscarborough/){ .md-button } [GitHub](https://github.com/MackMike){ .md-button } [About me](about.md){ .md-button }
 
-My nearly eight years as an enterprise macOS engineer taught me to write for people who need to get a task done. I am a volunteer Technical Editor for Apache OpenOffice documentation and a contributor to the CIS macOS Benchmarks. I have also completed Scriptorium's *Introduction to DITA* course.
+## Evidence
 
-[Resume](resume.md) · [LinkedIn](https://www.linkedin.com/in/miscarborough/) · [GitHub](https://github.com/MackMike) · [About](about.md)
+- **Onboarding documentation used by an entire Mac fleet.** At BlackRock, I wrote the getting-started guide that every employee issued a new MacBook used for onboarding.
+- **Credited editor on published user guides.** I'm named in the acknowledgments of the Apache OpenOffice 4.1 user guides.
+- **Security documentation contributor.** I contribute to the Center for Internet Security (CIS) macOS Benchmarks.
+- **Nearly eight years writing for the people who run and support systems.** As an enterprise macOS engineer, I wrote how-to guides, knowledge base content, and process documentation for end users, the Help Desk, and engineering teams.
 
-**Open to:** user-focused technical writing and editing roles.
-
----
-
-## Featured Projects
-
-### [Managed macOS Onboarding Guide](projects/managed-mac-onboarding.md)
-An end-user quick-start guide for non-technical employees setting up a company-managed Mac. Includes setup and troubleshooting flowcharts.
-
-### [KB Article: Troubleshooting Compliance Failures on Jamf-Managed Macs](projects/jamf-managed-mac-compliance-troubleshooting.md)
-An internal knowledge base article for IT support and engineering teams, organized by symptom, with a decision-flow diagram and remediation steps.
-
-### [KB Article: Troubleshooting VPN Certificate Issues on Managed macOS Devices](projects/vpn-certificate-troubleshooting-project.md)
-An internal knowledge base article for support teams, with step-by-step remediation and clear criteria for when to escalate.
-
-### [Migrate User Administrative Tool Documentation](projects/migration-tool-project.md)
-An administrator guide for an AppleScript tool that restores ownership and permissions after macOS reimaging, plus edited prompts, warnings, comments, and error messages. Original and revised versions are shown side by side.
-
-### [DITA Sample: Managed macOS Onboarding Guide](projects/dita-managed-mac-onboarding.md)
-The onboarding guide restructured into DITA concept, task, reference, and troubleshooting topics with a DITA map, published to styled HTML5 with the DITA Open Toolkit. [View the published output](assets/pdfs/dita/managed-mac-onboarding/out/index.html).
-
-### [Reading List API Documentation](projects/reading-list-api-project.md)
-Developer documentation for a fictional REST API, built OpenAPI-first: an OpenAPI 3.1 specification, a generated reference, a quickstart with curl, JavaScript, and Python examples, and standardized error documentation. All examples are tested against a mock server.
+**Open to:** user-focused technical writing and editing roles: end-user and administrator documentation, knowledge base content, and technical editing.
 
 ---
 
-## Skills and Tools
+## Start here
 
-**Writing and editing:** user and administrator documentation, knowledge base and troubleshooting content, process and workflow documentation, task-based writing, technical editing
+Three samples, about five minutes each, covering three kinds of work.
 
-**Authoring and publishing:** Markdown, Git and GitHub, MkDocs, Mermaid, DITA and XML (foundational), the DITA Open Toolkit, OpenAPI 3.1, Redocly CLI, and Prism (foundational)
-
-**Subject-matter platforms:** macOS, Jamf Pro
-
----
-
-## Additional Samples
-
-### [Apache OpenOffice Technical Editing](projects/openoffice-technical-editing-project.md)
-A technical editing sample from published Apache OpenOffice documentation, with before-and-after examples of structural and clarity edits.
-
-### [Atari Computer User Guide](projects/atari-user-guide-project.md)
-A Markdown user guide that applies modern technical writing practices to legacy computer documentation, covering setup and troubleshooting for readers unfamiliar with older systems.
+| Sample | Type | What to look for |
+| --- | --- | --- |
+| [Troubleshooting Compliance Failures](projects/jamf-managed-mac-compliance-troubleshooting-article.md) | Internal KB article | Organized by symptom, with the least disruptive fix first and an escalation checklist. [About this sample](projects/jamf-managed-mac-compliance-troubleshooting.md) |
+| [Apache OpenOffice Editing](projects/openoffice-technical-editing.md) | Technical editing | Before-and-after edits to published user guides. [About this sample](projects/openoffice-technical-editing-project.md) |
+| [Getting Started with Your Managed Mac](projects/managed-mac-onboarding-guide.md) | End-user quick-start | Written for non-technical new hires, with a setup flowchart. [About this sample](projects/managed-mac-onboarding.md) |
 
 ---
 
-## Featured LinkedIn Posts
+## More samples
 
-A small selection of posts on how I think about technical writing and documentation quality.
+**Structured authoring:** [the onboarding guide rebuilt in DITA](projects/dita-managed-mac-onboarding.md), with concept, task, reference, and troubleshooting topics published to HTML5 with the DITA Open Toolkit.
 
-- [Audience Awareness — and Why It Matters](https://tinyurl.com/4x3vuh3j)  
-  On designing documentation for readers with different levels of experience, context, and confidence.
+**Administrator documentation:** [Migrate User tool](projects/migration-tool-project.md), my own admin tool, with its interface text, code comments, and README rewritten. The original and revised versions are side by side.
 
-- [Documentation as User Support — and Why It Matters](https://tinyurl.com/4xrru9pv)  
-  On how effective documentation anticipates user questions and reduces the need for support tickets.
+**Troubleshooting:** [VPN certificate issues](projects/vpn-certificate-troubleshooting-project.md), a second KB article, based on a recurring enterprise support problem.
 
-- [Administrator Content — and Why It Matters](https://tinyurl.com/2rx58ahp)  
-  On writing administrator documentation that supports higher-impact decisions with clear scope, warnings, and outcomes.
+**Developer documentation:** [Reading List API](projects/reading-list-api-project.md), an OpenAPI 3.1 specification, quickstart, and error reference, with every example tested against a mock server.
 
-- [Confirmation Before Detail — and Why It Matters](https://tinyurl.com/4rw65rs2)  
-  On structuring troubleshooting content so readers can quickly decide whether a procedure matches their issue.
+**Rewriting my own early work:** [Atari computer user guide](projects/atari-user-guide-project.md), a guide I wrote before studying technical writing, rewritten using what I've learned since. Both versions are included.
+
+---
+
+## How I work
+
+Every page on this site is written in Markdown, version-controlled in Git, built with MkDocs, and checked by the [Vale](https://vale.sh/) prose linter on every push. [See the source on GitHub](https://github.com/MackMike/technical-writing-portfolio-site).
+
+**Tools:** Markdown, Git and GitHub, MkDocs, Mermaid, Vale, DITA and the DITA Open Toolkit, OpenAPI, Confluence, Jira, Microsoft Word.
+
+**Subject matter I know well:** macOS, Jamf Pro, and enterprise endpoint management. I learn new products quickly.
