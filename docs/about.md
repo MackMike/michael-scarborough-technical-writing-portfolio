@@ -42,4 +42,4 @@ A few of my LinkedIn posts on how I think about technical writing:
 - [Resume](resume.md)
 - [LinkedIn](https://www.linkedin.com/in/miscarborough/)
 - [GitHub](https://github.com/MackMike)
-- [Portfolio source on GitHub](https://github.com/MackMike/technical-writing-portfolio-site)
+- [Portfolio source on GitHub](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio)
