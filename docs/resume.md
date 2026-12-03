@@ -47,7 +47,7 @@ Technical writer and editor who brings nearly eight years of hands-on enterprise
 * Authored the getting-started guide that every user issued a new MacBook used for onboarding, reducing repeat support questions.
 * Created workflow documentation for engineering and support teams to standardize macOS core processes across IT Ops.
 * Created the user elevated-rights automation workflow and its documentation for engineering and Desktop Support teams, turning a request that required Help Desk intervention into a self-service process and reducing Help Desk calls.
-* Translated the complex macOS admin/security procedures into clear and usable documentation for the technical and ops audiences.
+* Translated complex macOS admin/security procedures into clear and usable documentation for the technical and ops audiences.
 * Worked in a Scrum-based engineering team, tracking work in Jira and reporting project status in regular Scrum meetings.
 
 ### Client Engineer, OlsonWorks Consulting Corp (Sephora)
