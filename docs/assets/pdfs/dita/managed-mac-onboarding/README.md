@@ -4,7 +4,7 @@
 This project adapts an end-user macOS onboarding guide into a modular DITA documentation set. It demonstrates structured authoring by separating explanatory, procedural, reference, and troubleshooting content into distinct DITA topic types and organizing them with a DITA map. The topics are published as styled HTML5 using the DITA Open Toolkit.
 
 ## View the Published Output
-[Getting Started with Your Managed Mac (HTML)](https://mackmike.github.io/technical-writing-portfolio-site/assets/pdfs/dita/managed-mac-onboarding/out/index.html)
+[Getting Started with Your Managed Mac (HTML)](https://portfolio.macmike.net/assets/pdfs/dita/managed-mac-onboarding/out/index.html)
 
 GitHub displays the files in `out/` as source code, so use the link above to see the rendered pages.
 
@@ -62,6 +62,6 @@ Building the output with the DITA Open Toolkit also taught me how strictly DITA 
 This project was created as a foundational DITA writing sample for a technical writing portfolio. It was my first DITA project, and I adapted an existing Markdown guide so the two formats can be compared. The scope was intentionally kept focused to demonstrate core DITA concepts clearly.
 
 ## Related
-- [Project write-up: DITA Sample: Managed macOS Onboarding Guide](https://mackmike.github.io/technical-writing-portfolio-site/projects/dita-managed-mac-onboarding/)
-- [Markdown version: Getting Started with Your Managed Mac](https://mackmike.github.io/technical-writing-portfolio-site/projects/managed-mac-onboarding-guide/)
+- [Project write-up: DITA Sample: Managed macOS Onboarding Guide](https://portfolio.macmike.net/projects/dita-managed-mac-onboarding/)
+- [Markdown version: Getting Started with Your Managed Mac](https://portfolio.macmike.net/projects/managed-mac-onboarding-guide/)
 - [Browse the topic source files on GitHub](https://github.com/MackMike/technical-writing-portfolio-site/tree/main/docs/assets/pdfs/dita/managed-mac-onboarding/topics)
