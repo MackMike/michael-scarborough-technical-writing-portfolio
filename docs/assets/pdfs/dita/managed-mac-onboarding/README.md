@@ -64,4 +64,4 @@ This project was created as a foundational DITA writing sample for a technical w
 ## Related
 - [Project write-up: DITA Sample: Managed macOS Onboarding Guide](https://portfolio.macmike.net/projects/dita-managed-mac-onboarding/)
 - [Markdown version: Getting Started with Your Managed Mac](https://portfolio.macmike.net/projects/managed-mac-onboarding-guide/)
-- [Browse the topic source files on GitHub](https://github.com/MackMike/technical-writing-portfolio-site/tree/main/docs/assets/pdfs/dita/managed-mac-onboarding/topics)
+- [Browse the topic source files on GitHub](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio/tree/main/docs/assets/pdfs/dita/managed-mac-onboarding/topics)
