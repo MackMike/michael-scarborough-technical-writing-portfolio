@@ -1,5 +1,7 @@
 # Apache OpenOffice Technical Editing
 
+> 📁 **Portfolio sample.** [About this sample](openoffice-technical-editing-project.md): where it came from and the decisions behind it.
+
 This sample highlights my technical editing work on Apache OpenOffice user documentation. The project demonstrates my ability to review and improve large documentation sets for clarity, consistency, usability, structure, and technical accuracy.
 
 ## Overview
@@ -8,6 +10,7 @@ My editing work focused on major OpenOffice user guides, including:
 - Calc 4.1 User Guide
 - Draw 4.1 User Guide
 - Impress 4.1 User Guide
+- Math 4.1 User Guide
 
 These projects required careful editorial review of end-user documentation to improve terminology, readability, organization, and overall documentation quality.
 
