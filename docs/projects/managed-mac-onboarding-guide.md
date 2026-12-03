@@ -1,5 +1,7 @@
 # Getting Started with Your Managed Mac
 
+> 📁 **Portfolio sample.** [About this sample](managed-mac-onboarding.md): where it came from and the decisions behind it.
+
 ## Overview
 
 This guide helps you set up and begin using your company-managed Mac. It covers common onboarding tasks such as connecting to Wi-Fi, signing in, completing multi-factor authentication (MFA), allowing automated setup to finish, connecting to Zscaler, and accessing company applications like Microsoft Outlook and other Microsoft 365 tools.
@@ -80,7 +82,7 @@ To continue setup, your Mac must be connected to the internet.
 1. Select the **Wi-Fi** icon in the menu bar
 2. Choose an available network
 
-   * This can be your home Wi-Fi or another trusted network
+    * This can be your home Wi-Fi or another trusted network
 3. Enter the password if prompted
 4. Confirm that the Wi-Fi icon shows an active connection
 
@@ -94,7 +96,7 @@ After enrollment or at the login screen:
 
 1. Enter your company email address and password
 
-   * Example: `jbob@mycompany.com`
+    * Example: `jbob@mycompany.com`
 2. If prompted, sign in with your Microsoft 365 account
 3. Wait for the desktop to load
 
@@ -146,7 +148,7 @@ If your organization uses Zscaler for secure access:
 1. Open the **Zscaler** application (if needed)
 2. Sign in with your company account
 
-   * Example: `jbob@mycompany.com`
+    * Example: `jbob@mycompany.com`
 3. Complete MFA if prompted
 4. Confirm that Zscaler shows a connected or active status
 
@@ -163,7 +165,7 @@ If you are working in a company office or connected to Zscaler, you may now conn
 1. Select the **Wi-Fi** icon in the menu bar
 2. Choose the approved secure company wireless network
 
-   * Example: `MyCompany-Secure`
+    * Example: `MyCompany-Secure`
 3. Enter your credentials if prompted
 4. Confirm that the Wi-Fi icon shows an active connection
 
@@ -178,7 +180,7 @@ To verify access:
 1. Open an application such as **Outlook** or **Word**
 2. Sign in with your company account if prompted
 
-   * Example: `jbob@mycompany.com`
+    * Example: `jbob@mycompany.com`
 3. Complete MFA if required
 4. Confirm the application opens and your account is recognized
 
@@ -259,7 +261,7 @@ When contacting support, include:
 
 * Your company email address
 
-  * Example: `jbob@mycompany.com`
+    * Example: `jbob@mycompany.com`
 * Your Mac serial number
 * A screenshot or description of the issue
 * The step or application involved
@@ -301,7 +303,7 @@ flowchart TD
 
 * Verify your email address
 
-  * Example: `jbob@mycompany.com`
+    * Example: `jbob@mycompany.com`
 * Confirm your password is correct and not expired
 * Check your Wi-Fi connection
 * Restart your Mac and try again
