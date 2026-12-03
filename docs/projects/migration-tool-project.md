@@ -4,7 +4,7 @@
 
 **Origin:** My own AppleScript tool, used by the Desktop team at BlackRock. This sample is my edit of my own earlier work, with the original included for comparison.
 
-[See the revised documentation and script](migrate-user-administrative-tool.md){ .md-button .md-button--primary } [View the original script](https://github.com/MackMike/technical-writing-portfolio-site/blob/main/docs/assets/pdfs/code/migrate-user-tool-original.applescript){ .md-button }
+[See the revised documentation and script](migrate-user-administrative-tool.md){ .md-button .md-button--primary } [View the original script](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio/blob/main/docs/assets/pdfs/code/migrate-user-tool-original.applescript){ .md-button }
 
 ## Context
 
