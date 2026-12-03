@@ -774,6 +774,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#enroll-your-mac-in-company-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enroll Your Mac in Company Management
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#sign-in-with-your-company-account" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1795,6 +1806,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#enroll-your-mac-in-company-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enroll Your Mac in Company Management
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#sign-in-with-your-company-account" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2026,8 +2048,9 @@
 </blockquote>
 <p>By the end of this guide, you can:</p>
 <ul>
-<li>Sign in to your Mac with your company account</li>
 <li>Connect to Wi-Fi</li>
+<li>Enroll your Mac in company management</li>
+<li>Sign in to your Mac with your company account</li>
 <li>Complete MFA using your approved iOS authentication app</li>
 <li>Allow automated enrollment and setup to finish</li>
 <li>Connect to Zscaler</li>
@@ -2039,7 +2062,8 @@
 <p>The diagram below shows the order of the main setup tasks. Each step is explained in detail in the sections that follow.</p>
 <pre class="mermaid"><code>flowchart TD
     A["Turn on the Mac"] --&gt; B["Connect to Wi-Fi"]
-    B --&gt; C["Sign in with your company account"]
+    B --&gt; R["Enroll on the Remote Management screen"]
+    R --&gt; C["Sign in with your company account"]
     C --&gt; D{"Prompted for MFA?"}
     D -- Yes --&gt; E["Approve on your iOS device"]
     D -- No --&gt; F
@@ -2071,50 +2095,72 @@ Do not share your company password or MFA verification code. IT never asks for t
 </blockquote>
 <hr />
 <h2 id="turn-on-the-mac-and-begin-setup">Turn On the Mac and Begin Setup</h2>
-<p>When you turn on a new or reissued company-managed Mac, it may automatically enroll in your organization’s device management system during setup.</p>
+<p>When you turn on a new or reissued company-managed Mac, the Setup Assistant walks you through a series of setup screens. Once the Mac is online, it checks whether it belongs to your company and enrolls in your company's device management system.</p>
 <p>In many enterprise environments, this process is supported by Apple Business Manager and a management platform such as Jamf.</p>
 <ol>
 <li>Connect the computer to a power source using the provided adapter</li>
 <li>Turn on the Mac</li>
-<li>Follow the setup screens until prompted to connect to Wi-Fi or sign in</li>
-<li>Allow automated enrollment and configuration to begin</li>
+<li>Choose your language and your country or region, then select <strong>Continue</strong></li>
 </ol>
 <blockquote>
-<p>ℹ️ During this process, your Mac may automatically apply company settings, security controls, and required configurations.</p>
+<p>ℹ️ Your IT team may skip some setup screens for you, so you might not see every screen described in this guide.</p>
 </blockquote>
 <hr />
 <h2 id="connect-to-wi-fi">Connect to Wi-Fi</h2>
-<p>To continue setup, your Mac must be connected to the internet.</p>
+<p>Your Mac must be connected to the internet before it can enroll in company management.</p>
+<p>On the <strong>Wi-Fi Network</strong> setup screen:</p>
 <ol>
-<li>Select the <strong>Wi-Fi</strong> icon in the menu bar</li>
 <li>
-<p>Choose an available network</p>
+<p>Select an available network</p>
 <ul>
 <li>This can be your home Wi-Fi or another trusted network</li>
-<li>Enter the password if prompted</li>
-<li>Confirm that the Wi-Fi icon shows an active connection</li>
 </ul>
 </li>
+<li>
+<p>Enter the network password if prompted</p>
+</li>
+<li>Select <strong>Continue</strong></li>
 </ol>
 <blockquote>
 <p>ℹ️ You do not need to connect to the company network yet.</p>
+<p>ℹ️ If your Mac is connected to a wired network, this screen may not appear.</p>
+</blockquote>
+<hr />
+<h2 id="enroll-your-mac-in-company-management">Enroll Your Mac in Company Management</h2>
+<p>After the Mac connects to the internet, it checks whether it belongs to your company. If it does, the <strong>Remote Management</strong> screen appears and shows that your organization can automatically configure your Mac.</p>
+<ol>
+<li>Read the screen, then select <strong>Continue</strong> or <strong>Enroll</strong></li>
+<li>
+<p>If prompted, sign in with your company email address and password, and complete MFA</p>
+<ul>
+<li>See <a href="#complete-mfa-using-your-ios-device">Complete MFA Using Your iOS Device</a></li>
+</ul>
+</li>
+<li>
+<p>Follow the remaining setup screens</p>
+</li>
+</ol>
+<blockquote>
+<p>⚠️ <strong>Important:</strong> If the <strong>Remote Management</strong> screen does not appear, do not finish setup on your own. Contact your IT team. Without enrollment, your Mac does not receive company settings, apps, or access.</p>
 </blockquote>
 <hr />
 <h2 id="sign-in-with-your-company-account">Sign In with Your Company Account</h2>
-<p>After enrollment or at the login screen:</p>
+<p>When setup is complete, sign in with your company account. Depending on how your company configured your Mac, you sign in on a setup screen or at the login window.</p>
 <ol>
 <li>
 <p>Enter your company email address and password</p>
 <ul>
 <li>Example: <code>jbob@mycompany.com</code></li>
-<li>If prompted, sign in with your Microsoft 365 account</li>
-<li>Wait for the desktop to load</li>
 </ul>
 </li>
+<li>
+<p>If prompted, sign in with your Microsoft 365 account</p>
+</li>
+<li>Wait for the desktop to load</li>
 </ol>
 <blockquote>
-<p>ℹ️ Your Mac login may be linked to your Microsoft 365 account.
-⏳ The first login may take longer than usual while setup completes.</p>
+<p>ℹ️ Your Mac login may be linked to your Microsoft 365 account.</p>
+<p>⏳ The first login may take longer than usual while setup completes.</p>
 </blockquote>
 <hr />
 <h2 id="complete-mfa-using-your-ios-device">Complete MFA Using Your iOS Device</h2>
@@ -2136,7 +2182,7 @@ Do not share your company password or MFA verification code. IT never asks for t
 <p>After signing in, your Mac may continue applying company settings in the background.</p>
 <p>This may include:</p>
 <ul>
-<li>Device enrollment through Apple Business Manager and Jamf</li>
+<li>Company configuration profiles from Jamf</li>
 <li>Security configuration</li>
 <li>Application installation</li>
 <li>Microsoft Office app installation</li>
