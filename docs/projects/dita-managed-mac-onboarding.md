@@ -1,63 +1,23 @@
-# DITA Sample: Managed macOS Onboarding Guide
+# DITA Sample: Managed Mac Onboarding Guide
 
-**One-sentence summary:**  
-A structured authoring sample that adapts a managed macOS onboarding guide into DITA using concept, task, reference, troubleshooting, and map-based organization, published to styled HTML5 with the DITA Open Toolkit.
+**Type:** Structured authoring (DITA XML) · **Audience:** New hires receiving a company-managed Mac · **Tools:** DITA, DITA Open Toolkit, XML, CSS
 
-## Overview
-This project reworks an end-user managed macOS onboarding guide into a modular DITA documentation set. The sample separates explanatory, procedural, reference, and troubleshooting content into distinct topic types and organizes them with a DITA map. It was created to demonstrate foundational DITA knowledge and show how the same documentation scenario can be presented in both Markdown and structured XML. The DITA source is also built into HTML output with the DITA Open Toolkit, so the finished guide can be read without opening the XML.
+**Origin:** My first DITA project, written for this portfolio by converting my [Markdown onboarding guide](managed-mac-onboarding-guide.md).
 
-## Audience
-- Hiring managers reviewing structured writing samples
-- Documentation teams using DITA or topic-based authoring
-- End users receiving a company-managed Mac
+[Read the published HTML output](../assets/pdfs/dita/managed-mac-onboarding/out/index.html){ .md-button .md-button--primary } [About the DITA set](dita-managed-mac-onboarding-guide.md){ .md-button } [View the DITA source](https://github.com/MackMike/technical-writing-portfolio-site/tree/main/docs/assets/pdfs/dita/managed-mac-onboarding){ .md-button }
 
-## Documentation Goal
-The goal of this sample is to demonstrate basic DITA authoring skills by converting an existing onboarding guide into reusable, topic-based XML. It shows an understanding of structured content, topic type separation, and map-based documentation assembly.
+## Context
 
-## What This Sample Demonstrates
-- Basic DITA authoring
-- Topic-based documentation design
-- Concept, task, reference, and troubleshooting topic types
-- DITA map organization
-- Structured XML writing
-- Adaptation of existing Markdown documentation into modular content
-- Publishing DITA to styled HTML5 with the DITA Open Toolkit
+Many documentation teams write in DITA, where content is split into small, typed topics that can be reused and assembled into different outputs. I wanted to show I can work that way. Converting a guide I had already written let me focus on structure instead of content, and it gives readers the same material in two formats to compare.
 
-## Tools / Methods
-- DITA XML
-- DITA Open Toolkit
-- Markdown
-- GitHub
-- Structured authoring principles
-- Topic-based writing
-- Content modularization
+## Constraints
 
-## Challenges / Writing Considerations
-- This sample required restructuring a linear onboarding guide into topic-based content that aligns with DITA conventions.
-- The content needed to be split into appropriate topic types so that explanation, procedures, support information, and troubleshooting were clearly separated.
-- Building the output with the DITA Open Toolkit exposed content-model errors that I had to correct, such as the required element order in task topics and the structure of the troubleshooting topic.
-- Because this was a first DITA project, the scope was intentionally limited to core topic types, map structure, and basic HTML5 publishing rather than content reuse or conditional processing.
+The hardest part was learning to think in topics. The Markdown guide reads top to bottom. DITA asks you to break content into minimal, self-contained pieces by type, so that they can be reused. Looking at familiar content through an entirely new structure was daunting. I'm still learning how maps are used, so I limited the scope to core topic types, one map, and HTML5 output, and left reuse and conditional processing for later.
 
-## Deliverables
-- DITA map
-- Concept topic
-- Task topics
-- Reference topics
-- Troubleshooting topic
-- Published HTML5 output with a custom stylesheet
-- Project page describing the DITA documentation set
-- Source files stored in the portfolio repository
+## Decisions
 
-## Outcome / Why It Matters
-This sample demonstrates the ability to learn and apply structured authoring concepts in a practical documentation scenario. It shows adaptability across formats and provides evidence of foundational DITA skills alongside Markdown-based portfolio work.
+I split the guide by information type: an overview concept, a prerequisites reference, tasks for initial setup, Zscaler, and apps, a readiness check, a support-information reference, and a troubleshooting topic, all assembled by one map. I built the output with the DITA Open Toolkit, which caught content-model errors I then fixed, such as the required element order in task topics. A custom stylesheet and a build script make the output readable and repeatable.
 
-## View the Project
-- **View published HTML output:** [Getting Started with Your Managed Mac (HTML)](../assets/pdfs/dita/managed-mac-onboarding/out/index.html)
-- **View final sample:** [DITA Sample: Getting Started with Your Managed Mac](dita-managed-mac-onboarding-guide.md)
-- **View DITA source folder in GitHub:** [managed-mac-onboarding source files](https://github.com/MackMike/technical-writing-portfolio-site/tree/main/docs/assets/pdfs/dita/managed-mac-onboarding)
-- **View DITA map in GitHub:** [managed-mac-onboarding.ditamap](https://github.com/MackMike/technical-writing-portfolio-site/blob/main/docs/assets/pdfs/dita/managed-mac-onboarding/managed-mac-onboarding.ditamap)
-- **View original Markdown-based sample:** [Getting Started with Your Managed Mac](managed-mac-onboarding-guide.md)
-- **View repository:** [GitHub Repository](https://github.com/MackMike/michael-scarborough-technical-writing-portfolio)
+## Result
 
-## Related Skills
-DITA, DITA Open Toolkit, structured authoring, topic-based writing, XML, end-user documentation, troubleshooting documentation, content modularity
+The published HTML output can be read without opening any XML. The source files and map are on GitHub, and the Markdown version of the same guide is one click away for comparison.
