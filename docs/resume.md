@@ -67,6 +67,6 @@ Technical writer and editor who brings nearly eight years of hands-on enterprise
 
 ## External Links
 * [Download PDF Resume](assets/pdfs/scarborough-resume.pdf)
-* [Portfolio](https://MackMike.github.io/technical-writing-portfolio-site/)
+* [Portfolio](https://portfolio.macmike.net/)
 * [LinkedIn](https://www.linkedin.com/in/miscarborough)
 * [GitHub](https://github.com/MackMike)
