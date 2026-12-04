@@ -2,13 +2,13 @@
 
 **Technical writer and editor.** I write the documentation people use to get something done: user guides, knowledge base articles, and administrator docs. I also edit published documentation for clarity and consistency.
 
-[Resume](resume.md){ .md-button .md-button--primary } [LinkedIn](https://www.linkedin.com/in/miscarborough/){ .md-button } [GitHub](https://github.com/MackMike){ .md-button } [About me](about.md){ .md-button }
+[Email me](mailto:michael@macmike.net){ .md-button .md-button--primary } [Resume](resume.md){ .md-button } [LinkedIn](https://www.linkedin.com/in/miscarborough/){ .md-button } [GitHub](https://github.com/MackMike){ .md-button } [About me](about.md){ .md-button }
 
 ## Evidence
 
 - **Onboarding documentation used by an entire Mac fleet.** At BlackRock, I wrote the getting-started guide that every employee issued a new MacBook used for onboarding.
 - **Credited editor on published user guides.** I'm named in the acknowledgments of the Apache OpenOffice 4.1 user guides.
-- **Security documentation contributor.** I contribute to the Center for Internet Security (CIS) macOS Benchmarks.
+- **Named contributor to security benchmarks.** I'm credited in the Center for Internet Security (CIS) macOS 26 Tahoe Benchmark and continue to contribute to later editions.
 - **Nearly eight years writing for the people who run and support systems.** As an enterprise macOS engineer, I wrote how-to guides, knowledge base content, and process documentation for end users, the Help Desk, and engineering teams.
 
 **Open to:** user-focused technical writing and editing roles: end-user and administrator documentation, knowledge base content, and technical editing.
@@ -24,6 +24,8 @@ Three samples, about five minutes each, covering three kinds of work.
 | [Troubleshooting Compliance Failures](projects/jamf-managed-mac-compliance-troubleshooting-article.md) | Internal KB article | Organized by symptom, with the least disruptive fix first and an escalation checklist. [About this sample](projects/jamf-managed-mac-compliance-troubleshooting.md) |
 | [Apache OpenOffice Editing](projects/openoffice-technical-editing.md) | Technical editing | Before-and-after edits to published user guides. [About this sample](projects/openoffice-technical-editing-project.md) |
 | [Getting Started with Your Managed Mac](projects/managed-mac-onboarding-guide.md) | End-user quick-start | Written for non-technical new hires, with a setup flowchart. [About this sample](projects/managed-mac-onboarding.md) |
+
+**[See all 8 samples by document type](projects/index.md)**
 
 ---
 
