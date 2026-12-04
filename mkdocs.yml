@@ -1,11 +1,15 @@
 site_name: Michael Scarborough | Technical Writing Portfolio
 site_url: https://portfolio.macmike.net/
+site_description: >-
+  Technical writing and editing samples by Michael Scarborough: user guides,
+  knowledge base articles, administrator docs, technical editing, and DITA.
 repo_url: https://github.com/MackMike/michael-scarborough-technical-writing-portfolio
 repo_name: View source on GitHub
 edit_uri: blob/main/docs/
 
 theme:
   name: material
+  custom_dir: overrides
   logo: assets/pdfs/logo.svg
   favicon: images/favicon.png
   features:
