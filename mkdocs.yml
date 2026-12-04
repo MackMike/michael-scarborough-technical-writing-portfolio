@@ -1,8 +1,8 @@
 site_name: Michael Scarborough | Technical Writing Portfolio
 site_url: https://portfolio.macmike.net/
 site_description: >-
-  Technical writing and editing samples by Michael Scarborough: user guides,
-  knowledge base articles, administrator docs, technical editing, and DITA.
+    Technical writing and editing samples: knowledge base articles, user guides,
+    administrator docs, and edits to published Apache OpenOffice guides.
 repo_url: https://github.com/MackMike/michael-scarborough-technical-writing-portfolio
 repo_name: View source on GitHub
 edit_uri: blob/main/docs/
@@ -71,3 +71,4 @@ markdown_extensions:
   - pymdownx.tabbed:
       alternate_style: true
   - pymdownx.details
+  
