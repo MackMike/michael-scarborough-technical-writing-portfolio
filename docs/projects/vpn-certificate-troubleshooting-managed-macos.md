@@ -362,23 +362,23 @@ Before removing anything, verify:
 Use the organization’s approved re-enrollment workflow. In general:
 
 1. Document the current state
-   - serial number
-   - assigned user
-   - certificate state
-   - VPN configuration state
-   - recent errors
-   - remediation steps already attempted
+    - serial number
+    - assigned user
+    - certificate state
+    - VPN configuration state
+    - recent errors
+    - remediation steps already attempted
 
 2. Remove broken management artifacts only if approved by your process
 
 3. Re-enroll the Mac using the approved method
 
 4. Confirm the following after enrollment
-   - the management profile is present
-   - the device checks in successfully
-   - the required certificate installs
-   - the required VPN profile installs
-   - the user can authenticate successfully if no upstream issue remains
+    - the management profile is present
+    - the device checks in successfully
+    - the required certificate installs
+    - the required VPN profile installs
+    - the user can authenticate successfully if no upstream issue remains
 
 ### Important
 
