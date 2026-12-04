@@ -15,6 +15,7 @@ theme:
   features:
     - content.code.copy
     - content.action.view
+    - navigation.indexes
 
 extra:
   analytics:
@@ -26,6 +27,7 @@ nav:
   - About: about.md
   - Resume: resume.md
   - Projects:
+      - projects/index.md
       - Jamf Compliance Troubleshooting (KB):
           - About this sample: projects/jamf-managed-mac-compliance-troubleshooting.md
           - The article: projects/jamf-managed-mac-compliance-troubleshooting-article.md
