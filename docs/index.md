@@ -21,9 +21,9 @@ Three samples, about five minutes each, covering three kinds of work.
 
 | Sample | Type | What to look for |
 | --- | --- | --- |
-| [Troubleshooting Compliance Failures](projects/jamf-managed-mac-compliance-troubleshooting-article.md) | Internal KB article | Organized by symptom, with the least disruptive fix first and an escalation checklist. [About this sample](projects/jamf-managed-mac-compliance-troubleshooting.md) |
-| [Apache OpenOffice Editing](projects/openoffice-technical-editing.md) | Technical editing | Before-and-after edits to published user guides. [About this sample](projects/openoffice-technical-editing-project.md) |
-| [Getting Started with Your Managed Mac](projects/managed-mac-onboarding-guide.md) | End-user quick-start | Written for non-technical new hires, with a setup flowchart. [About this sample](projects/managed-mac-onboarding.md) |
+| [Troubleshooting Compliance Failures](projects/jamf-managed-mac-compliance-troubleshooting-article.md) | Internal KB article | Organized by what the technician sees, so they can start mid-ticket. Least disruptive fix first, then clear escalation criteria. [About this sample](projects/jamf-managed-mac-compliance-troubleshooting.md) |
+| [Apache OpenOffice Editing](projects/openoffice-technical-editing.md) | Technical editing | The original, my revision, and the reason for each edit, including a section I reordered so readers understand the code before they see it. [About this sample](projects/openoffice-technical-editing-project.md) |
+| [Getting Started with Your Managed Mac](projects/managed-mac-onboarding-guide.md) | End-user quick-start | A new hire can finish setup in 20–30 minutes and knows what to do if a step fails. A flowchart shows the setup order. [About this sample](projects/managed-mac-onboarding.md) |
 
 **[See all 8 samples by document type](projects/index.md)**
 
