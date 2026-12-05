@@ -7,7 +7,7 @@ Technical writer and editor who brings nearly eight years of hands-on enterprise
 
 **Documentation:** Process and workflow documentation, user guides, administrator documentation, knowledge base articles, getting-started guides, troubleshooting content
 
-**Writing and Editing:** Technical editing, information architecture, structured authoring (DITA), task-based writing, style guide adherence
+**Writing and Editing:** Technical editing, information architecture, structured authoring (DITA, introductory), task-based writing, style guide adherence
 
 **Tools:** Markdown, Git and GitHub, MkDocs, Mermaid, Vale, Atlassian Confluence, Microsoft Word, Microsoft 365, Jira, ServiceNow, draw.io, Figma
 

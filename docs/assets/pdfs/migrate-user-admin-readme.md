@@ -48,9 +48,9 @@ Before running this application, verify the following:
    `bigboy.billybob`
 
    Do **not** enter:
-   - the user’s full name
-   - a display name
-   - an account name that does not exactly match the home folder name
+    - the user’s full name
+    - a display name
+    - an account name that does not exactly match the home folder name
 
 ## Important Limitation
 This application does **not** validate the entered account name against LDAP or Active Directory.
