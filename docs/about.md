@@ -6,10 +6,30 @@ Documentation became central to my engineering work. At BlackRock and earlier at
 
 ## What I Do Now
 
-- **Technical editing:** I volunteer as a Technical Editor for Apache OpenOffice documentation, where I review and revise user guide content for clarity, consistency, usability, and technical accuracy.
+- **Technical editing:** I volunteer as a Technical Editor for Apache OpenOffice documentation, where I review and revise user guide content for clarity, consistency, usability, and technical accuracy. Since July 2024, I've worked on the Calc, Draw, and Impress guides, about 900 pages combined.
 - **Security documentation:** I'm a named contributor to the CIS macOS 26 Tahoe Benchmark and continue to contribute to later editions, including macOS 27 Golden Gate.
 - **Content review:** I take short-term contracts reviewing and editing content, including AI-generated text and a user manual edited to a client standards guide.
 - **Portfolio work:** I maintain writing samples in Markdown, introductory DITA XML (published to HTML5 with the DITA Open Toolkit), and OpenAPI-based API documentation. I have also completed Scriptorium's *Introduction to DITA* course.
+
+## What Colleagues Say
+
+Short excerpts from recommendations written by people I've worked with. The first three are on my [LinkedIn profile](https://www.linkedin.com/in/miscarborough/details/recommendations/), where you can read them in full.
+
+> "I have thoroughly enjoyed working with Michael on the OpenOffice user guides. ... He correctly evaluated the status and needs of the project and tailored his work accordingly. ... His work was highly accurate and I rarely found errors of either commission or omission."
+>
+> Francis Campos, volunteer and committer on the Apache OpenOffice project, and a retired technical manager and data analyst.
+
+> "Michael added a lot to OpenOffice documentation efforts. He was always reliable, open to suggestions, and on time."
+>
+> Michele Petrovsky, Lecturer and Instructor, Cheyney University of Pennsylvania. A fellow OpenOffice editor, quoted with permission; not on LinkedIn.
+
+> "Mike created documentation that was used heavily by the help desk and desktop support teams."
+>
+> Michael Whitright, then Desktop Operations Lead at Sephora.
+
+> "Michael was recognized as a contributor to the CIS security benchmarks for Apple macOS, offering enhancements to controls which enhanced the wider enterprise Mac community."
+>
+> Richard Matthews, Enterprise Technology Leader. We worked together at BlackRock.
 
 ## Why My Background Matters
 
