@@ -8,7 +8,7 @@
 
 ## Context
 
-The Apache OpenOffice 4.1 user guides cover Calc, Math, Draw, and Impress. They're long, they're written by volunteers, and they're published on the project wiki and as downloadable guides that users rely on to learn the software. I edited chapters across all four.
+The Apache OpenOffice 4.1 user guides cover Calc, Math, Draw, and Impress. They're long, they're written by volunteers, and they're published on the project wiki and as downloadable guides that users rely on to learn the software. Since July 2024, I've worked on the Calc, Draw, and Impress guides, which total about 900 pages, and on the Math guide.
 
 ## Constraints
 
@@ -21,3 +21,13 @@ Clarity was the most frequent problem, so I treated it as the main job: rewritin
 ## Result
 
 The edited guides are published, and I'm named in their acknowledgments. The before-and-after examples show the kind of changes I make and why.
+
+## What my co-editors say
+
+> "He correctly evaluated the status and needs of the project and tailored his work accordingly. ... His work was highly accurate and I rarely found errors of either commission or omission."
+>
+> Francis Campos, volunteer and committer on the Apache OpenOffice project, who worked with me on the user guides. [Full recommendation on LinkedIn](https://www.linkedin.com/in/miscarborough/details/recommendations/)
+
+> "Michael added a lot to OpenOffice documentation efforts. He was always reliable, open to suggestions, and on time."
+>
+> Michele Petrovsky, Lecturer and Instructor, Cheyney University of Pennsylvania, a fellow OpenOffice editor. Quoted with permission.
