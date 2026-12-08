@@ -7,9 +7,13 @@
 ## Evidence
 
 - **Onboarding documentation used by an entire Mac fleet.** At BlackRock, I wrote the getting-started guide that every employee issued a new MacBook used for onboarding.
-- **Credited editor on published user guides.** I'm named in the acknowledgments of the Apache OpenOffice 4.1 user guides.
+- **Credited editor on published user guides.** I'm named in the acknowledgments of the Apache OpenOffice 4.1 user guides, where I've worked on the Calc, Draw, and Impress guides, about 900 pages combined.
 - **Named contributor to security benchmarks.** I'm credited in the Center for Internet Security (CIS) macOS 26 Tahoe Benchmark and continue to contribute to later editions.
 - **Nearly eight years writing for the people who run and support systems.** As an enterprise macOS engineer, I wrote how-to guides, knowledge base content, and process documentation for end users, the Help Desk, and engineering teams.
+
+> "His work was highly accurate and I rarely found errors of either commission or omission."
+>
+> Francis Campos, volunteer and committer on the Apache OpenOffice project. [More from colleagues](about.md#what-colleagues-say)
 
 **Open to:** user-focused technical writing and editing roles: end-user and administrator documentation, knowledge base content, and technical editing.
 
