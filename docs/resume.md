@@ -31,7 +31,7 @@ Technical writer and editor who brings nearly eight years of hands-on enterprise
 **July 2024–Present**
 
 * Edit OpenOffice user documentation for clarity, consistency, and technical accuracy, focusing on the Calc, Math, Draw, and Impress user guides.
-* Improved the readability and editorial quality of the Calc 4.1, Math 4.1, Draw 4.1, and Impress 4.1 user guides to support task completion and user understanding.
+* Worked on the Calc 4.1, Draw 4.1, and Impress 4.1 user guides (about 900 pages combined) and the Math 4.1 guide since July 2024, improving readability and the consistency of style and terminology.
 * Acknowledged by name for contributions in the published Apache OpenOffice user guides.
 
 ### Contract Writer and Content Reviewer, Outlier AI, Mercor, and Micro1
